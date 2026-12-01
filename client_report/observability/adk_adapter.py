@@ -86,7 +86,7 @@ class ADKObservabilityAdapter(BaseConnector):
         op = (metadata or {}).get("operation", "invoke")
         started_at = datetime.now(timezone.utc)
         t0 = time.perf_counter()
-        status = RunStatus.SUCCESS
+        status = RunStatus.COMPLETED
         error_msg: Optional[str] = None
         output = ""
 
@@ -94,7 +94,7 @@ class ADKObservabilityAdapter(BaseConnector):
             output = await run_adk_agent(agent, prompt, session_id=session_id)
             return output
         except Exception as exc:
-            status = RunStatus.ERROR
+            status = RunStatus.FAILED
             error_msg = str(exc)
             raise
         finally:
@@ -109,11 +109,11 @@ class ADKObservabilityAdapter(BaseConnector):
             if self.enabled:
                 report = AgentRunReport(
                     agent_name=self.name,
-                    framework=self.framework,
                     trace_id=f"{self.name}-{int(t0 * 1000)}",
+                    input=prompt,
+                    output=output,
                     status=status,
                     started_at=started_at,
-                    completed_at=datetime.now(timezone.utc),
                     latency_ms=latency_ms,
                     error=error_msg,
                     metadata=metadata or {},
