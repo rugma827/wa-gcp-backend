@@ -1,25 +1,25 @@
 # Python version: 3.12 (required — pydantic-core has no wheels for 3.13+)
 # Web framework
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
+fastapi>=0.133.0,<1.0.0
+uvicorn[standard]>=0.30.6
 
 # GCP
-google-cloud-aiplatform==1.68.0
+google-cloud-aiplatform>=1.68.0
 google-genai>=0.8.0
 google-adk>=1.0.0
-google-cloud-bigquery==3.25.0
-google-cloud-secret-manager==2.20.2
-google-cloud-firestore==2.19.0
+google-cloud-bigquery>=3.25.0
+google-cloud-secret-manager>=2.20.2
+google-cloud-firestore>=2.19.0
 google-cloud-storage>=2.18.0
-firebase-admin==6.5.0
+firebase-admin>=6.5.0
 
 # Google OAuth + Calendar
-google-auth==2.34.0
-google-auth-oauthlib==1.2.1
-google-api-python-client==2.143.0
+google-auth>=2.34.0
+google-auth-oauthlib>=1.2.1
+google-api-python-client>=2.157.0
 
 # MCP / WebSocket / HTTP
-httpx==0.27.2
+httpx>=0.27.2
 aiohttp>=3.9.0
 wsproto>=1.2.0
 python-multipart>=0.0.9
@@ -37,5 +37,5 @@ jinja2>=3.1.4
 pdfkit>=1.0.0
 
 # Utilities
-python-dotenv==1.0.1
-pydantic==2.9.2
+python-dotenv>=1.0.1
+pydantic>=2.9.2
