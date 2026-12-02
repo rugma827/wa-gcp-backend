@@ -9,6 +9,8 @@ google-genai>=0.8.0
 google-cloud-bigquery==3.25.0
 google-cloud-secret-manager==2.20.2
 google-cloud-firestore==2.19.0
+google-cloud-dataplex>=2.3.0
+google-adk>=1.0.0
 firebase-admin==6.5.0
 
 # Google OAuth + Calendar
@@ -21,6 +23,11 @@ httpx==0.27.2
 
 # PPTX generation
 python-pptx==1.0.2
+
+# Client Monitor
+numpy>=1.26.0
+yfinance>=0.2.40
+pyyaml>=6.0.2
 
 # Utilities
 python-dotenv==1.0.1
