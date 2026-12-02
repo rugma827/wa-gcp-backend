@@ -2,6 +2,7 @@
 
 Modules mounted:
   /meeting-prep/*   — Meeting Prep (MCP client → wa-mcp)
+  /monitor/*        — Client Monitor (Priority Queue)
 
 Planned (add include_router calls when ready):
   /morning-notes/*  — Morning Notes
@@ -122,11 +123,13 @@ async def generic_exception_handler(request: Request, exc: Exception):
 from meeting_prep.router import router as meeting_prep_router
 from assist.router import router as assist_router
 from client_report.router import router as client_report_router
+from client_monitor.router import router as client_monitor_router
 from market_research.router import router as market_research_router
 
 app.include_router(meeting_prep_router)
 app.include_router(assist_router)
 app.include_router(client_report_router)
+app.include_router(client_monitor_router)
 app.include_router(market_research_router)
 
 # Future modules — uncomment when ready:
@@ -144,7 +147,7 @@ def health():
     return {
         "status": "healthy",
         "service": "wa-backend",
-        "modules": ["meeting_prep", "assist", "client_report", "market_research"],
+        "modules": ["meeting_prep", "assist", "client_report", "client_monitor", "market_research"],
     }
 
 
