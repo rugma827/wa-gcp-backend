@@ -121,16 +121,15 @@ async def generic_exception_handler(request: Request, exc: Exception):
 
 from meeting_prep.router import router as meeting_prep_router
 from assist.router import router as assist_router
+from client_impact.router import router as client_impact_router
 
 app.include_router(meeting_prep_router)
 app.include_router(assist_router)
+app.include_router(client_impact_router)
 
 # Future modules — uncomment when ready:
 # from morning_notes.router import router as morning_notes_router
 # app.include_router(morning_notes_router)
-#
-# from cia.router import router as cia_router
-# app.include_router(cia_router)
 
 
 # ── Health ────────────────────────────────────────────────────────────────────
@@ -140,7 +139,7 @@ def health():
     return {
         "status": "healthy",
         "service": "wa-backend",
-        "modules": ["meeting_prep", "assist"],
+        "modules": ["meeting_prep", "assist", "client_impact"],
     }
 
 
