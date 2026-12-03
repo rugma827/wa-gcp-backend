@@ -297,7 +297,7 @@ def _get_market_data(
             price_moves = {"mild": {}, "moderate": {}, "severe": {}}
             for row in sector_rows:
                 sector = row.get("sector", "")
-                base_move = row.get("price_move_pct", 0.0)
+                base_move = float(row.get("price_move_pct", 0.0) or 0.0)
                 if sector and sector != "_meta":
                     price_moves["mild"][sector] = round(
                         base_move * SCENARIO_MULTIPLIERS["mild"], 2

@@ -126,7 +126,7 @@ def loss_estimator_tool(
         # Step 2: Direct impact (includes ALL exposed holdings — both positive and negative directions)
         direct_usd = 0.0
         for h in exposed:
-            domain_move = moves.get(h["domain"], 0.0)
+            domain_move = _to_float(moves.get(h["domain"], 0.0))
             direct_usd += h["market_value"] * (domain_move / 100)
 
         # Step 3: Indirect/contagion (P2: VIX-adjusted)
@@ -138,7 +138,7 @@ def loss_estimator_tool(
             if h["domain"] not in affected_domains
             and h.get("asset_class") in ("Equity", "equity")
         ]
-        negative_moves = [v for v in moves.values() if v < 0]
+        negative_moves = [_to_float(v) for v in moves.values() if _to_float(v) < 0]
         proxy_move = min(negative_moves) if negative_moves else 0.0
         indirect_value = sum(h["market_value"] for h in indirect_holdings)
         indirect_usd = indirect_value * (proxy_move * contagion_mult / 100)
@@ -157,7 +157,7 @@ def loss_estimator_tool(
         ]
         hedge_offset_usd = 0.0
         for h in hedge_holdings:
-            domain_move = moves.get(h["domain"], 0.0)
+            domain_move = _to_float(moves.get(h["domain"], 0.0))
             hedge_offset_usd += h["market_value"] * (domain_move / 100)
 
         # P4: Currency impact
@@ -171,7 +171,7 @@ def loss_estimator_tool(
         net_impact_pct = (net_impact_usd / total_portfolio_value * 100) if total_portfolio_value > 0 else 0.0
 
         # Average base move
-        domain_moves = [moves.get(d, 0.0) for d in affected_domains if d in moves]
+        domain_moves = [_to_float(moves.get(d, 0.0)) for d in affected_domains if d in moves]
         avg_base_move = sum(domain_moves) / len(domain_moves) if domain_moves else 0.0
 
         scenarios[scenario] = {
@@ -201,7 +201,7 @@ def loss_estimator_tool(
     deep_loss_positions = []
     moderate_moves = price_moves.get("moderate", {})
     for h in exposed:
-        domain_move = moderate_moves.get(h["domain"], 0.0)
+        domain_move = _to_float(moderate_moves.get(h["domain"], 0.0))
         impact_usd = h["market_value"] * (domain_move / 100)
         post_event_value = h["market_value"] + impact_usd
         cost_basis = h.get("cost_basis", h["market_value"])
@@ -252,7 +252,7 @@ def _compute_hidden_concentration(
         top_holdings = fund_top_holdings.get(fund_id, {})
 
         for stock, stock_weight_in_fund in top_holdings.items():
-            effective_weight = fund_weight * (stock_weight_in_fund / 100)
+            effective_weight = fund_weight * (_to_float(stock_weight_in_fund) / 100)
             if stock not in stock_exposure:
                 stock_exposure[stock] = {"weight": 0.0, "funds": []}
             stock_exposure[stock]["weight"] += effective_weight
@@ -323,9 +323,11 @@ def _compute_top_holdings_impact(
 
         for stock, stock_weight_in_fund in top_holdings.items():
             if stock in stock_moves:
-                stock_value = fund_value * (stock_weight_in_fund / 100)
-                impact = stock_value * (stock_moves[stock] / 100)
-                effective_weight = (h.get("weight_pct", 0.0) * stock_weight_in_fund / 100)
+                sw = _to_float(stock_weight_in_fund)
+                sm = _to_float(stock_moves[stock])
+                stock_value = fund_value * (sw / 100)
+                impact = stock_value * (sm / 100)
+                effective_weight = (_to_float(h.get("weight_pct", 0.0)) * sw / 100)
 
                 if stock not in stock_impact:
                     stock_impact[stock] = {"weight": 0.0, "impact": 0.0}

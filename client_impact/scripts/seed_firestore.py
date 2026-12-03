@@ -5,8 +5,9 @@ Usage:
 """
 
 import json
+import re
 from pathlib import Path
-from typing import Callable
+from typing import Any, Callable
 
 from client_impact.config import (
     TABLE_CLIENT_MASTER,
@@ -16,6 +17,43 @@ from client_impact.config import (
     TABLE_MARKET_EVENTS,
     get_firestore_client,
 )
+
+
+_NUMERIC_RE = re.compile(r"^-?\d+(?:\.\d+)?$")
+_PRESERVE_STRING_KEYS = {
+    "client_id",
+    "fund_id",
+    "event_id",
+    "activity_id",
+    "performed_by",
+    "symbol",
+    "name",
+    "title",
+    "description",
+    "source",
+    "sector",
+    "date",
+    "timestamp",
+    "last_updated",
+    "updated_at",
+    "created_at",
+    "account_opened_date",
+    "currency",
+    "base_currency",
+}
+
+
+def _coerce_numerics(obj: Any, key: str | None = None) -> Any:
+    """Recursively convert numeric string values to int/float, preserving IDs & dates."""
+    if isinstance(obj, dict):
+        return {k: _coerce_numerics(v, key=k) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_coerce_numerics(v) for v in obj]
+    if isinstance(obj, str) and key not in _PRESERVE_STRING_KEYS:
+        s = obj.strip()
+        if _NUMERIC_RE.match(s):
+            return float(s) if "." in s else int(s)
+    return obj
 
 
 def _seed_collection(
@@ -37,7 +75,7 @@ def _seed_collection(
 
     for item in items:
         doc_id = doc_id_fn(item)
-        batch.set(col.document(doc_id), item)
+        batch.set(col.document(doc_id), _coerce_numerics(item))
         count += 1
         if count % 450 == 0:
             batch.commit()
