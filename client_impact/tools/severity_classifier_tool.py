@@ -22,6 +22,21 @@ from client_impact.config import (
 )
 
 
+def _to_float(val, default: float = 0.0) -> float:
+    """Safely convert numeric or string values to float."""
+    if val is None or val == "":
+        return default
+    if isinstance(val, (int, float)):
+        return float(val)
+    if isinstance(val, str):
+        cleaned = val.replace(",", "").replace("$", "").strip()
+        try:
+            return float(cleaned)
+        except ValueError:
+            return default
+    return default
+
+
 def severity_classifier_tool(
     net_impact_pct_moderate: float,
     risk_profile: str,
@@ -49,6 +64,15 @@ def severity_classifier_tool(
     ips = json.loads(ips_json)
     hidden_concentration = json.loads(hidden_concentration_json)
 
+    for h in holdings:
+        h["weight_drift"] = _to_float(h.get("weight_drift"))
+        h["actual_weight"] = _to_float(h.get("actual_weight"))
+        h["target_weight"] = _to_float(h.get("target_weight"))
+
+    net_impact_pct_moderate = _to_float(net_impact_pct_moderate)
+    total_portfolio_value = _to_float(total_portfolio_value)
+    event_severity_score = int(_to_float(event_severity_score))
+
     # ── Step 5: Severity Classification ──────────────────────────────────────
 
     threshold = RISK_TOLERANCE_THRESHOLDS.get(risk_profile, 6.0)
@@ -72,14 +96,14 @@ def severity_classifier_tool(
 
     # Hard overrides from IPS
     # Check if any drift exceeds IPS drift_threshold_rebalance
-    ips_drift_threshold = ips.get("drift_threshold_rebalance", 5)
+    ips_drift_threshold = _to_float(ips.get("drift_threshold_rebalance", 5), 5.0)
     max_holding_drift = max(
         (abs(h.get("weight_drift", 0.0)) for h in holdings), default=0.0
     )
     ips_breach = max_holding_drift > ips_drift_threshold if ips_drift_threshold else False
 
     # Check for compliance flags (e.g. cash exceeding IPS max)
-    cash_max = ips.get("cash_max", 100)
+    cash_max = _to_float(ips.get("cash_max", 100), 100.0)
     cash_holdings = [h for h in holdings if h.get("asset_class") == "Cash"]
     cash_weight = sum(h.get("actual_weight", 0.0) for h in cash_holdings)
     compliance_flag = cash_weight > cash_max if cash_max else False
@@ -142,14 +166,14 @@ def severity_classifier_tool(
     flags = []
 
     # Single fund concentration (using actual_weight)
-    max_fund_weight = ips.get("max_single_fund_weight", HOLDING_CONCENTRATION_LIMIT)
+    max_fund_weight = _to_float(ips.get("max_single_fund_weight", HOLDING_CONCENTRATION_LIMIT), HOLDING_CONCENTRATION_LIMIT)
     for h in holdings:
         weight = h.get("actual_weight", 0.0)
         if weight > max_fund_weight:
             flags.append(f"fund:{h.get('fund_id', 'unknown')}={round(weight, 1)}%")
 
     # Asset class concentration
-    max_sector = ips.get("max_sector_weight", DOMAIN_CONCENTRATION_LIMIT)
+    max_sector = _to_float(ips.get("max_sector_weight", DOMAIN_CONCENTRATION_LIMIT), DOMAIN_CONCENTRATION_LIMIT)
     for ac, weight in actual_by_class.items():
         if weight > max_sector:
             flags.append(f"asset_class:{ac}={round(weight, 1)}%")

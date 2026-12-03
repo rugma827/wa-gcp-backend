@@ -24,6 +24,21 @@ from client_impact.config import (
 )
 
 
+def _to_float(val, default: float = 0.0) -> float:
+    """Safely convert numeric or string values (e.g. '150000.0', '$1,200') to float."""
+    if val is None or val == "":
+        return default
+    if isinstance(val, (int, float)):
+        return float(val)
+    if isinstance(val, str):
+        cleaned = val.replace(",", "").replace("$", "").strip()
+        try:
+            return float(cleaned)
+        except ValueError:
+            return default
+    return default
+
+
 def loss_estimator_tool(
     holdings_json: str,
     price_moves_json: str,
@@ -71,14 +86,19 @@ def loss_estimator_tool(
     for h in holdings:
         h["domain"] = fund_domain_map.get(h.get("fund_id", ""), "unknown")
 
-    # Normalize field names from DB schema
+    # Normalize field names & numeric types from DB schema
+    total_portfolio_value = _to_float(total_portfolio_value)
+    vix_level = _to_float(vix_level)
+    dxy_change_pct = _to_float(dxy_change_pct)
+    event_severity_score = int(_to_float(event_severity_score))
+
     for h in holdings:
-        if "current_value" in h and "market_value" not in h:
-            h["market_value"] = h["current_value"]
-        if "cost_basis_total" in h and "cost_basis" not in h:
-            h["cost_basis"] = h["cost_basis_total"]
-        if "actual_weight" in h and "weight_pct" not in h:
-            h["weight_pct"] = h["actual_weight"]
+        raw_mv = h.get("market_value", h.get("current_value"))
+        h["market_value"] = _to_float(raw_mv)
+        raw_cb = h.get("cost_basis", h.get("cost_basis_total"))
+        h["cost_basis"] = _to_float(raw_cb, h["market_value"])
+        raw_wt = h.get("weight_pct", h.get("actual_weight"))
+        h["weight_pct"] = _to_float(raw_wt)
         if "asset_class" not in h:
             h["asset_class"] = "Equity"
 
