@@ -22,6 +22,31 @@ def _load_skill(filename: str) -> str:
         return json.load(f)["agent_instructions"]
 
 
+_RISK_PROFILE_MAP = {
+    "conservative": "Conservative",
+    "very conservative": "Conservative",
+    "capital preservation": "Conservative",
+    "low": "Low Risk",
+    "low risk": "Low Risk",
+    "moderate": "Moderate",
+    "medium": "Moderate",
+    "balanced": "Moderate",
+    "moderate growth": "Moderate Growth",
+    "growth": "Moderate Growth",
+    "aggressive": "Aggressive Growth",
+    "aggressive growth": "Aggressive Growth",
+    "high": "Aggressive Growth",
+}
+
+
+def _normalize_risk_profile(value: object) -> str:
+    """Map LLM/Firestore risk_tolerance variants to RiskProfile enum values."""
+    if not isinstance(value, str):
+        return "Moderate"
+    cleaned = value.strip().lower()
+    return _RISK_PROFILE_MAP.get(cleaned, "Moderate")
+
+
 def run_client_screener(affected_domains: list[DomainImpact]) -> list[ScreenedClient]:
     """Screen all clients and return those with major sector overlap to affected domains.
 
@@ -110,6 +135,9 @@ def run_client_screener(affected_domains: list[DomainImpact]) -> list[ScreenedCl
                 text = text[start:end]
 
         clients_raw = json.loads(text)
+        for c in clients_raw:
+            if isinstance(c, dict):
+                c["risk_profile"] = _normalize_risk_profile(c.get("risk_profile"))
         return [ScreenedClient(**c) for c in clients_raw]
     except (json.JSONDecodeError, ValueError) as e:
         raise RuntimeError(f"Client Screener failed to parse LLM response: {e}\nRaw: {response}")
