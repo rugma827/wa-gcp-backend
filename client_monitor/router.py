@@ -95,9 +95,12 @@ async def run_demo():
         execute_bq_query, f"SELECT COUNT(*) AS c FROM {me_tbl}"
     )
     if has_market and has_market[0].get("c", 0) > 0:
+        from client_monitor.tools.bq_tool import get_bq_client
+        from client_monitor.config import GCP_PROJECT_ID, BQ_DATASET
+        bq = get_bq_client()
         for tbl_name in ["simulation_result", "market_impact", "goal_impact_assessment", "market_event"]:
-            tbl = _cs_table(tbl_name)
-            await asyncio.to_thread(bq_write, f"DELETE FROM {tbl} WHERE TRUE")
+            full_tbl = f"{GCP_PROJECT_ID}.{BQ_DATASET}.{tbl_name}"
+            await asyncio.to_thread(lambda t=full_tbl: bq.query(f"TRUNCATE TABLE `{t}`").result())
         risk_tbl = _cs_table("risk")
         await asyncio.to_thread(
             bq_write,
@@ -138,6 +141,10 @@ async def has_market_events():
 
     available is true only when CIA wrote a record today (run_date == today).
     """
+    from client_monitor.config import SKIP_MARKET_EVENTS
+    if SKIP_MARKET_EVENTS():
+        return {"available": False, "event_count": 0, "cia_event_date": None,
+                "graph_event_date": None, "synced_to_graph": False}
     try:
         from client_monitor.tools.bq_tool import get_firestore
         from client_monitor.config import FS_CIA_GRAPH_EVENTS
@@ -189,15 +196,22 @@ async def clear_market_events():
         from client_monitor.tools.cs_tool import _cs_table, execute_bq_query
         from client_monitor.agents.action_agent import _write_client_state
 
+        from client_monitor.tools.bq_tool import get_bq_client
+        from client_monitor.config import GCP_PROJECT_ID, BQ_DATASET
+
         risk_tbl = _cs_table("risk")
         await asyncio.to_thread(
             bq_write,
             f"UPDATE {risk_tbl} SET status = 'MITIGATED' "
             f"WHERE type IN ('market_exposure_risk', 'goal_at_risk', 'concentration_risk')"
         )
+        # Streaming buffer blocks DELETE — use truncate via BQ client instead
+        bq = get_bq_client()
         for tbl_name in ["simulation_result", "market_impact", "goal_impact_assessment", "market_event"]:
-            tbl = _cs_table(tbl_name)
-            await asyncio.to_thread(bq_write, f"DELETE FROM {tbl} WHERE TRUE")
+            full_tbl = f"{GCP_PROJECT_ID}.{BQ_DATASET}.{tbl_name}"
+            await asyncio.to_thread(
+                lambda t=full_tbl: bq.query(f"TRUNCATE TABLE `{t}`").result()
+            )
 
         c_tbl = _cs_table("client")
         clients = await asyncio.to_thread(execute_bq_query, f"SELECT client_id FROM {c_tbl}")
@@ -214,6 +228,10 @@ async def clear_market_events():
 @router.post("/sync-market-events", response_model=MonitorResponse)
 async def sync_market_events():
     """Sync CIA market events from Firestore to BQ, run market scenarios, return updated board."""
+    from client_monitor.config import SKIP_MARKET_EVENTS
+    if SKIP_MARKET_EVENTS():
+        logger.info("sync-market-events: skipped (SKIP_MARKET_EVENTS=true)")
+        return await run_monitor(DEMO_DATE, is_demo=True, skip_data_sync=True)
     try:
         from client_monitor.agents.market_event_agent import sync_market_events as _sync
         today   = DEMO_DATE

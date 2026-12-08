@@ -188,7 +188,7 @@ async def market_ticker():
         bq = bigquery.Client(project=os.getenv("GCP_PROJECT_ID", "agentic-wealthadvisor"))
         dataset = os.getenv("BQ_DATASET", "wealth_advisor")
         rows = list(bq.query(
-            f"SELECT COUNT(*) AS cnt, SUM(aum) AS total_aum "
+            f"SELECT COUNT(*) AS cnt, SUM(net_worth) AS total_aum "
             f"FROM `{bq.project}.{dataset}.client`"
         ).result())
         if rows:

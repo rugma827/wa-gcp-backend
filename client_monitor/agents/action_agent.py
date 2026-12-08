@@ -50,6 +50,42 @@ def _derive_tier(pscore: int) -> str:
     return "NIL"
 
 
+def _run_pre_compute(scenario: dict[str, Any], today: str) -> None:
+    """Run pre_compute_query steps. Supports multi-step SQL separated by ';;;'."""
+    if scenario.get("pre_compute_type") == "market_simulation":
+        from client_monitor.agents.market_event_agent import market_simulation_handler
+        market_simulation_handler(today)
+        return
+
+    query = scenario.get("pre_compute_query")
+    if not query:
+        return
+
+    for step in [s.strip() for s in query.split(";;;") if s.strip()]:
+        bq_write(step.replace("'$today'", f"'{today}'").replace("$today", f"'{today}'"))
+
+
+def _sql_str(val: Any) -> str:
+    if val is None:
+        return "NULL"
+    return "'" + str(val).replace("'", "\\'") + "'"
+
+
+def _sql_float(val: Any) -> str:
+    if val is None:
+        return "NULL"
+    try:
+        return str(float(val))
+    except (TypeError, ValueError):
+        return "NULL"
+
+
+def _sql_json(val: list) -> str:
+    return "'" + json.dumps(val).replace("'", "\\'") + "'"
+
+
+# ── Exported for market_event_agent ──────────────────────────────────────────
+
 def _write_risk(client_id: str, scenario: dict[str, Any], signal: dict[str, Any], today: str,
                 risk_tbl: str = "") -> None:
     risk_id = f"{client_id}_{scenario['risk_type']}"
@@ -103,7 +139,6 @@ def _write_action_execution(client_id: str, scenario: dict[str, Any], signal: di
 
 def _write_client_state(client_id: str, today: str,
                         risk_tbl: str = "", ae_tbl: str = "", cs_tbl: str = "") -> None:
-    """Read all OPEN risks for client, compute score + tier, INSERT into client_state."""
     risk_tbl = risk_tbl or _cs_table("risk")
     ae_tbl   = ae_tbl   or _cs_table("action_execution")
 
@@ -123,7 +158,6 @@ def _write_client_state(client_id: str, today: str,
 
     state_id = f"{client_id}_{today}"
     cs_tbl = cs_tbl or _cs_table("client_state")
-    # Delete any stale/duplicate rows for this client+date before upserting
     bq_write(f"DELETE FROM {cs_tbl} WHERE client_id = '{client_id}' AND date = '{today}'")
     bq_write(f"""
         INSERT INTO {cs_tbl}
@@ -136,41 +170,113 @@ def _write_client_state(client_id: str, today: str,
     """)
 
 
-def _run_pre_compute(scenario: dict[str, Any], today: str) -> None:
-    """Run pre_compute_query steps. Supports multi-step SQL separated by ';;;'."""
-    if scenario.get("pre_compute_type") == "market_simulation":
-        from client_monitor.agents.market_event_agent import market_simulation_handler
-        market_simulation_handler(today)
+# ── Batch helpers ─────────────────────────────────────────────────────────────
+
+def _batch_write_risks(risk_rows: list[dict], risk_tbl: str) -> None:
+    """Batch upsert all risk rows in one MERGE per risk_id using UNNEST."""
+    if not risk_rows:
+        return
+    values = ",\n".join(
+        f"('{r['risk_id']}', '{r['client_id']}', {_sql_str(r['risk_type'])}, "
+        f"'OPEN', DATE '{r['today']}', DATE '{r['today']}', "
+        f"{_sql_float(r.get('signal_value'))}, "
+        f"{_sql_str(r.get('signal_detail', ''))}, "
+        f"{_sql_str(r.get('evidence', ''))}, "
+        f"'action_agent', {_sql_str(r.get('version', 'v1.0'))})"
+        for r in risk_rows
+    )
+    bq_write(f"""
+        MERGE {risk_tbl} T
+        USING (
+            SELECT * FROM UNNEST([
+                STRUCT<risk_id STRING, client_id STRING, type STRING, status STRING,
+                       detected_on DATE, last_seen DATE, signal_value FLOAT64,
+                       signal_detail STRING, evidence STRING, source STRING, version STRING>
+                {values}
+            ])
+        ) S ON T.risk_id = S.risk_id
+        WHEN MATCHED THEN UPDATE SET
+            client_id = S.client_id, status = 'OPEN', last_seen = S.last_seen,
+            detected_on = COALESCE(T.detected_on, S.detected_on),
+            signal_value = S.signal_value, signal_detail = S.signal_detail,
+            evidence = S.evidence, source = S.source, version = S.version
+        WHEN NOT MATCHED THEN INSERT
+            (risk_id, client_id, type, status, detected_on, last_seen,
+             signal_value, signal_detail, evidence, source, version)
+        VALUES
+            (S.risk_id, S.client_id, S.type, 'OPEN', S.detected_on, S.last_seen,
+             S.signal_value, S.signal_detail, S.evidence, S.source, S.version)
+    """)
+
+
+def _batch_write_action_executions(ae_rows: list[dict], ae_tbl: str, today: str) -> None:
+    """Batch delete+insert all action execution rows in 2 BQ jobs."""
+    if not ae_rows:
+        return
+    exec_ids = ", ".join(f"'{r['exec_id']}'" for r in ae_rows)
+    bq_write(f"DELETE FROM {ae_tbl} WHERE exec_id IN ({exec_ids})")
+    values = ",\n".join(
+        f"('{r['exec_id']}', '{r['client_id']}', '{r['action_id']}', '{r['risk_id']}', "
+        f"'PROPOSED', '{today}', {_sql_str(r.get('evidence', ''))}, 'action_agent')"
+        for r in ae_rows
+    )
+    bq_write(f"""
+        INSERT INTO {ae_tbl}
+            (exec_id, client_id, action_id, risk_id, status,
+             proposed_date, justification, source)
+        VALUES {values}
+    """)
+
+
+def _batch_write_client_states(fired_clients: set[str], today: str,
+                                risk_tbl: str, ae_tbl: str, cs_tbl: str) -> None:
+    """Compute and write client_state for all fired clients in 4 BQ jobs total."""
+    if not fired_clients:
         return
 
-    query = scenario.get("pre_compute_query")
-    if not query:
-        return
+    cids_sql = ", ".join(f"'{c}'" for c in fired_clients)
 
-    for step in [s.strip() for s in query.split(";;;") if s.strip()]:
-        bq_write(step.replace("'$today'", f"'{today}'").replace("$today", f"'{today}'"))
+    # 1 BQ read — all open risks for all fired clients
+    risk_rows = execute_bq_query(
+        f"SELECT client_id, type AS risk_type FROM {risk_tbl} "
+        f"WHERE client_id IN ({cids_sql}) AND status = 'OPEN'"
+    )
+    risks_by_client: dict[str, list] = {c: [] for c in fired_clients}
+    for r in risk_rows:
+        if "error" not in r:
+            risks_by_client[r["client_id"]].append(r["risk_type"])
 
+    # 1 BQ read — all proposed actions for all fired clients
+    action_rows = execute_bq_query(
+        f"SELECT DISTINCT client_id, action_id FROM {ae_tbl} "
+        f"WHERE client_id IN ({cids_sql}) AND status = 'PROPOSED'"
+    )
+    actions_by_client: dict[str, list] = {c: [] for c in fired_clients}
+    for r in action_rows:
+        if "error" not in r and r.get("action_id"):
+            actions_by_client[r["client_id"]].append(r["action_id"])
 
-def _sql_str(val: Any) -> str:
-    """Render a Python value as a SQL string literal or NULL."""
-    if val is None:
-        return "NULL"
-    return "'" + str(val).replace("'", "\\'") + "'"
+    as_of = datetime.now(timezone.utc).isoformat()
 
+    # 1 BQ write — delete stale rows
+    bq_write(f"DELETE FROM {cs_tbl} WHERE client_id IN ({cids_sql}) AND date = '{today}'")
 
-def _sql_float(val: Any) -> str:
-    """Render a Python value as a SQL FLOAT64 literal or NULL."""
-    if val is None:
-        return "NULL"
-    try:
-        return str(float(val))
-    except (TypeError, ValueError):
-        return "NULL"
-
-
-def _sql_json(val: list) -> str:
-    """Render a Python list as a SQL JSON string literal."""
-    return "'" + json.dumps(val).replace("'", "\\'") + "'"
+    # 1 BQ write — batch insert all client states
+    values = ",\n".join(
+        f"('{c}_{today}', '{c}', '{today}', "
+        f"'{_derive_tier(sum(_WEIGHTS.get(rt, 0) for rt in risks_by_client[c]))}', "
+        f"{sum(_WEIGHTS.get(rt, 0) for rt in risks_by_client[c])}, "
+        f"{_sql_json(risks_by_client[c])}, "
+        f"{_sql_json(actions_by_client[c])}, "
+        f"'{as_of}')"
+        for c in fired_clients
+    )
+    bq_write(f"""
+        INSERT INTO {cs_tbl}
+            (state_id, client_id, date, tier, priority_score,
+             open_risks, next_best_actions, as_of)
+        VALUES {values}
+    """)
 
 
 # ── Main entry point ─────────────────────────────────────────────────────────
@@ -184,6 +290,7 @@ def run_action_agent(today: str, skip_market: bool = False) -> dict[str, Any]:
     """
     from client_monitor.config import SKIP_MARKET_EVENTS
     skip_market = skip_market or SKIP_MARKET_EVENTS()
+
     # Pre-warm CS context for all tables used in this agent
     lookup_context([
         "evaluation_scenario", "risk", "action_execution", "client_state", "client",
@@ -212,11 +319,12 @@ def run_action_agent(today: str, skip_market: bool = False) -> dict[str, Any]:
         logger.warning("No active evaluation_scenario rows found — run /monitor/seed first")
         return {"risks_written": 0, "clients_touched": 0}
 
-    # Reset all OPEN risks before re-evaluating — prevents stale risks persisting
+    # Reset all OPEN risks before re-evaluating
     bq_write(f"UPDATE {risk_tbl} SET status = 'MITIGATED' WHERE status = 'OPEN'")
 
     fired_clients: set[str] = set()
-    risks_written = 0
+    pending_risks: list[dict] = []
+    pending_ae:    list[dict] = []
 
     for scenario in scenarios:
         if "error" in scenario:
@@ -264,27 +372,47 @@ def run_action_agent(today: str, skip_market: bool = False) -> dict[str, Any]:
                 logger.error("signal_query failed for %s / %s: %s", sid, client_id, e, exc_info=True)
                 signal = {}
 
-            # Write Risk
-            try:
-                _write_risk(client_id, scenario, signal, today, risk_tbl)
-                risks_written += 1
-            except Exception as e:
-                logger.error("_write_risk failed for %s / %s: %s", sid, client_id, e, exc_info=True)
+            # Accumulate risk row
+            pending_risks.append({
+                "risk_id":      f"{client_id}_{scenario['risk_type']}",
+                "client_id":    client_id,
+                "risk_type":    scenario["risk_type"],
+                "today":        today,
+                "signal_value": signal.get("signal_value"),
+                "signal_detail": signal.get("signal_detail", ""),
+                "evidence":     signal.get("evidence", ""),
+                "version":      scenario.get("version", "v1.0"),
+            })
 
-            # Write ActionExecution
-            try:
-                _write_action_execution(client_id, scenario, signal, today, ae_tbl)
-            except Exception as e:
-                logger.error("_write_action_execution failed for %s / %s: %s", sid, client_id, e, exc_info=True)
+            # Accumulate action execution row
+            if scenario.get("action_id"):
+                pending_ae.append({
+                    "exec_id":   f"{client_id}_{scenario['action_id']}_{today}",
+                    "client_id": client_id,
+                    "action_id": scenario["action_id"],
+                    "risk_id":   f"{client_id}_{scenario['risk_type']}",
+                    "evidence":  signal.get("evidence", ""),
+                })
 
-    # Write ClientState for all fired clients
-    for client_id in fired_clients:
-        try:
-            _write_client_state(client_id, today, risk_tbl, ae_tbl, cs_tbl)
-        except Exception as e:
-            logger.error("_write_client_state failed for %s: %s", client_id, e, exc_info=True)
+    # Batch write all risks — 1 MERGE job
+    try:
+        _batch_write_risks(pending_risks, risk_tbl)
+    except Exception as e:
+        logger.error("_batch_write_risks failed: %s", e, exc_info=True)
 
-    # Write NIL ClientState for clients with no open risks — batch all in 2 BQ jobs
+    # Batch write all action executions — 2 BQ jobs
+    try:
+        _batch_write_action_executions(pending_ae, ae_tbl, today)
+    except Exception as e:
+        logger.error("_batch_write_action_executions failed: %s", e, exc_info=True)
+
+    # Batch write client states for fired clients — 4 BQ jobs
+    try:
+        _batch_write_client_states(fired_clients, today, risk_tbl, ae_tbl, cs_tbl)
+    except Exception as e:
+        logger.error("_batch_write_client_states failed: %s", e, exc_info=True)
+
+    # Batch write NIL client states — 2 BQ jobs
     all_clients = execute_bq_query(f"SELECT client_id FROM {client_tbl}")
     nil_clients = [
         row["client_id"] for row in all_clients
@@ -305,6 +433,7 @@ def run_action_agent(today: str, skip_market: bool = False) -> dict[str, Any]:
             VALUES {nil_values}
         """)
 
+    risks_written = len(pending_risks)
     logger.info(
         "ActionAgent complete: %d risks written, %d clients touched",
         risks_written, len(fired_clients),
