@@ -1339,6 +1339,13 @@ Return ONLY valid JSON.""",
                             "error": error_msg,
                             "progress": self._get_progress(state)
                         }
+                    # Output step failure — surface the error in the section so UI shows it
+                    if step_num == 8:
+                        sections_data.append({
+                            "section": "output",
+                            "title": "Generate Report",
+                            "data": {"pdf_path": None, "message": f"PDF generation failed: {error_msg}"}
+                        })
 
             result = {
                 "type": "complete",

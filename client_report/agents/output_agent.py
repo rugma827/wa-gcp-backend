@@ -92,7 +92,7 @@ class OutputAgent:
         except Exception as e:
             import traceback
             print(f"[PDF] Error: {traceback.format_exc()}")
-            return f"PDF generation failed: {str(e)}"
+            raise RuntimeError(f"PDF generation failed: {str(e)}") from e
     
     def _generate_summary(self, sections: Dict) -> str:
         """Generate executive summary"""

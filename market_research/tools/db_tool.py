@@ -47,8 +47,8 @@ def _is_fresh(generated_at: Optional[str]) -> bool:
 
 
 def _pick_newest_fresh(docs: list[dict[str, Any]]) -> dict[str, Any] | None:
-    """Return the newest document within TTL, stripping internal cache fields."""
-    fresh = [d for d in docs if _is_fresh(d.get("generated_at"))]
+    """Return the newest document within TTL that has both docx and pptx paths."""
+    fresh = [d for d in docs if _is_fresh(d.get("generated_at")) and d.get("files", {}).get("docx_path") and d.get("files", {}).get("pptx_path")]
     if not fresh:
         return None
     fresh.sort(key=lambda d: d.get("generated_at") or "", reverse=True)

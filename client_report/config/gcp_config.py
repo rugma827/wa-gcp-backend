@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 GCP_PROJECT_ID: str = os.getenv("GCP_PROJECT_ID", "agentic-wealthadvisor")
 GCP_LOCATION: str = os.getenv("GCP_LOCATION", "us-west1")
 VERTEX_LOCATION: str = os.getenv("VERTEX_LOCATION", "global")
-VERTEX_MODEL_ID: str = os.getenv("VERTEX_MODEL_ID", "gemini-3.5-flash-lite")
+VERTEX_MODEL_ID: str = os.getenv("GEMINI_MODEL_ID", "gemini-2.0-flash-lite")
 
 # Configure Google GenAI / ADK to use Vertex AI via Application Default Credentials
 os.environ.setdefault("GOOGLE_GENAI_USE_VERTEXAI", "TRUE")

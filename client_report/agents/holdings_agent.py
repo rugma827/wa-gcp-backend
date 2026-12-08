@@ -18,8 +18,11 @@ class HoldingsAgent:
             holdings = state_data.get("holdings", [])
             period = state_data.get("period", {})
 
-            start_date = period.get("start_date", "2025-10-01")
-            end_date = period.get("end_date", "2025-12-31")
+            if isinstance(period, dict):
+                start_date = period.get("start_date", "2025-10-01")
+                end_date = period.get("end_date", "2025-12-31")
+            else:
+                start_date, end_date = get_quarter_dates(str(period))
 
             tickers = list(set(h["ticker"] for h in holdings))
 

@@ -16,7 +16,7 @@ from contextlib import asynccontextmanager
 
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 logging.basicConfig(level=logging.INFO, stream=sys.stdout)
 
@@ -85,10 +85,13 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
 
 # ── App ───────────────────────────────────────────────────────────────────────
 
+from morning_notes.router import start_scheduler as mn_start, stop_scheduler as mn_stop
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Future: start background schedulers (morning notes, etc.)
+    mn_start()
     yield
+    mn_stop()
 
 
 app = FastAPI(
@@ -126,6 +129,8 @@ from client_report.router import router as client_report_router
 from client_monitor.router import router as client_monitor_router
 from market_research.router import router as market_research_router
 from client_impact.router import router as client_impact_router
+from portfolio_rebalance.router import router as portfolio_rebalance_router
+from morning_notes.router import router as morning_notes_router
 
 app.include_router(meeting_prep_router)
 app.include_router(assist_router)
@@ -133,10 +138,8 @@ app.include_router(client_report_router)
 app.include_router(client_monitor_router)
 app.include_router(market_research_router)
 app.include_router(client_impact_router)
-
-# Future modules — uncomment when ready:
-# from morning_notes.router import router as morning_notes_router
-# app.include_router(morning_notes_router)
+app.include_router(portfolio_rebalance_router)
+app.include_router(morning_notes_router)
 
 
 # ── Health ────────────────────────────────────────────────────────────────────
@@ -146,8 +149,57 @@ def health():
     return {
         "status": "healthy",
         "service": "wa-backend",
-        "modules": ["meeting_prep", "assist", "client_report", "client_monitor", "market_research", "client_impact"],
+        "modules": ["meeting_prep", "assist", "client_report", "client_monitor", "market_research", "client_impact", "portfolio_rebalance", "morning_notes"],
     }
+
+
+# ── Market Ticker ─────────────────────────────────────────────────────────────
+
+_ticker_cache: dict = {}
+
+@app.get("/market-ticker")
+async def market_ticker():
+    """Return S&P 500 price/change, total AUM and client count."""
+    import asyncio, time
+    from datetime import datetime, timezone
+
+    now = time.time()
+    # Cache for 15 minutes
+    if _ticker_cache.get("ts") and now - _ticker_cache["ts"] < 900:
+        return _ticker_cache["data"]
+
+    result: dict = {}
+
+    # S&P 500 via yfinance
+    try:
+        import yfinance as yf
+        spx = await asyncio.to_thread(lambda: yf.Ticker("^GSPC").fast_info)
+        result["sp500"] = {
+            "value": round(spx.last_price, 2),
+            "change_pct": round((spx.last_price / spx.previous_close - 1) * 100, 2),
+        }
+    except Exception as e:
+        logging.getLogger(__name__).warning("S&P ticker fetch failed: %s", e)
+        result["sp500"] = None
+
+    # AUM + client count from BQ
+    try:
+        from google.cloud import bigquery
+        bq = bigquery.Client(project=os.getenv("GCP_PROJECT_ID", "agentic-wealthadvisor"))
+        dataset = os.getenv("BQ_DATASET", "wealth_advisor")
+        rows = list(bq.query(
+            f"SELECT COUNT(*) AS cnt, SUM(aum) AS total_aum "
+            f"FROM `{bq.project}.{dataset}.client`"
+        ).result())
+        if rows:
+            result["aum"] = float(rows[0]["total_aum"] or 0)
+            result["clients"] = int(rows[0]["cnt"] or 0)
+    except Exception as e:
+        logging.getLogger(__name__).warning("BQ AUM fetch failed: %s", e)
+
+    _ticker_cache["ts"] = now
+    _ticker_cache["data"] = result
+    return result
 
 
 # ── Entrypoint ────────────────────────────────────────────────────────────────
