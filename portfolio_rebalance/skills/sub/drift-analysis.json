@@ -1,0 +1,12 @@
+{
+    "command": "/drift-analysis",
+    "description": "Calculate asset-class and fund-level drift against IPS targets",
+    "tools_required": ["get_portfolio_data", "calculate_portfolio_drift"],
+    "output_contract": {
+        "asset_class_drift": "list of {category, current, target, drift, status, label}",
+        "fund_drift": "list of {fund_id, actual_weight, target_weight, drift, status}",
+        "rebalance_needed": "bool",
+        "total_value": "float"
+    },
+    "agent_instructions": "Call get_portfolio_data then calculate_portfolio_drift for the client. Return the full drift result including asset_class_drift, fund_drift, rebalance_needed, and total_value. Do not interpret or summarise — return raw tool output only."
+}

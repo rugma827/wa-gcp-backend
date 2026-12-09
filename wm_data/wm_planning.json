@@ -1,0 +1,1310 @@
+[
+ {
+  "pk": "GOAL",
+  "sk": "G_C005_RET",
+  "client_id": "C005",
+  "type": "retirement_income",
+  "target_amount": 2200000,
+  "target_date": "2030-09-30",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_HARG_MILE",
+  "client_id": "15634602",
+  "type": "education_milestone",
+  "target_amount": 150000,
+  "target_date": "2027-06-01",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C012_GROWTH",
+  "client_id": "C012",
+  "type": "wealth_growth",
+  "target_amount": 1500000,
+  "target_date": "2035-01-01",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_PAI_BIZ",
+  "client_id": "15678284",
+  "type": "business_expansion",
+  "target_amount": 500000,
+  "target_date": "2028-01-01",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_WILL_INCOME",
+  "client_id": "15740900",
+  "type": "income_stability",
+  "target_amount": 80000,
+  "target_date": "2032-01-01",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_DAVIS_RET",
+  "client_id": "15628767",
+  "type": "retirement_income",
+  "target_amount": 120000,
+  "target_date": "2027-02-10",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_JENK_LEGACY",
+  "client_id": "C013",
+  "type": "legacy_wealth",
+  "target_amount": 5000000,
+  "target_date": "2040-01-01",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_MARC_HOME",
+  "client_id": "15623828",
+  "type": "property_purchase",
+  "target_amount": 60000,
+  "target_date": "2029-06-30",
+  "priority": 1,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C021_RET",
+  "client_id": "C021",
+  "type": "retirement_income",
+  "target_amount": 2200000.0,
+  "target_date": "2033-03-15",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C022_GROWTH",
+  "client_id": "C022",
+  "type": "wealth_growth",
+  "target_amount": 1500000.0,
+  "target_date": "2039-06-10",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C023_LEGACY",
+  "client_id": "C023",
+  "type": "legacy_wealth",
+  "target_amount": 6000000.0,
+  "target_date": "2042-09-01",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C024_HOME",
+  "client_id": "C024",
+  "type": "property_purchase",
+  "target_amount": 60000.0,
+  "target_date": "2029-06-30",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C025_RET",
+  "client_id": "C025",
+  "type": "retirement_income",
+  "target_amount": 120000.0,
+  "target_date": "2027-11-05",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C026_MILE",
+  "client_id": "C026",
+  "type": "education_milestone",
+  "target_amount": 150000.0,
+  "target_date": "2027-09-01",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C026_RET",
+  "client_id": "C026",
+  "type": "retirement_income",
+  "target_amount": 900000.0,
+  "target_date": "2038-12-01",
+  "priority": 2.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C027_INCOME",
+  "client_id": "C027",
+  "type": "income_stability",
+  "target_amount": 80000.0,
+  "target_date": "2033-04-01",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C028_GROWTH",
+  "client_id": "C028",
+  "type": "wealth_growth",
+  "target_amount": 900000.0,
+  "target_date": "2040-06-15",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C029_BIZ",
+  "client_id": "C029",
+  "type": "business_expansion",
+  "target_amount": 500000.0,
+  "target_date": "2028-03-10",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C030_GROWTH",
+  "client_id": "C030",
+  "type": "wealth_growth",
+  "target_amount": 200000.0,
+  "target_date": "2032-08-15",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C031_RET",
+  "client_id": "C031",
+  "type": "retirement_income",
+  "target_amount": 1200000.0,
+  "target_date": "2033-04-15",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C032_GROWTH",
+  "client_id": "C032",
+  "type": "wealth_growth",
+  "target_amount": 800000.0,
+  "target_date": "2040-02-14",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C033_LEGACY",
+  "client_id": "C033",
+  "type": "legacy_wealth",
+  "target_amount": 3000000.0,
+  "target_date": "2045-09-22",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "GOAL",
+  "sk": "G_C034_GROWTH",
+  "client_id": "C034",
+  "type": "wealth_growth",
+  "target_amount": 10000000.0,
+  "target_date": "2042-06-11",
+  "priority": 1.0,
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15634602",
+  "client_id": "15634602",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 60,
+    "min_pct": 55,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 35,
+    "min_pct": 30,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 2,
+    "max_pct": 10
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C005",
+  "client_id": "C005",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 90,
+    "min_pct": 80,
+    "max_pct": 95
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 5,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C012",
+  "client_id": "C012",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 80,
+    "min_pct": 70,
+    "max_pct": 85
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15600001",
+  "client_id": "15600001",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 60,
+    "min_pct": 55,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 35,
+    "min_pct": 30,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 2,
+    "max_pct": 10
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15740900",
+  "client_id": "15740900",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 65,
+    "min_pct": 55,
+    "max_pct": 75
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15623828",
+  "client_id": "15623828",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 60,
+    "min_pct": 50,
+    "max_pct": 70
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 5,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15628767",
+  "client_id": "15628767",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 65,
+    "min_pct": 55,
+    "max_pct": 75
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15678284",
+  "client_id": "15678284",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 10,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C013",
+  "client_id": "C013",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 95,
+    "min_pct": 85,
+    "max_pct": 100
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_15699772",
+  "client_id": "15699772",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 85,
+    "min_pct": 75,
+    "max_pct": 95
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C021",
+  "client_id": "C021",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C022",
+  "client_id": "C022",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C023",
+  "client_id": "C023",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 80,
+    "min_pct": 70,
+    "max_pct": 90
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C024",
+  "client_id": "C024",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C025",
+  "client_id": "C025",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C026",
+  "client_id": "C026",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 60,
+    "min_pct": 50,
+    "max_pct": 70
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 35,
+    "min_pct": 25,
+    "max_pct": 45
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C027",
+  "client_id": "C027",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C028",
+  "client_id": "C028",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C029",
+  "client_id": "C029",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C030",
+  "client_id": "C030",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C031",
+  "client_id": "C031",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C032",
+  "client_id": "C032",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C033",
+  "client_id": "C033",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 80,
+    "min_pct": 70,
+    "max_pct": 90
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C034",
+  "client_id": "C034",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C021",
+  "client_id": "C021",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C022",
+  "client_id": "C022",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C023",
+  "client_id": "C023",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 80,
+    "min_pct": 70,
+    "max_pct": 90
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C024",
+  "client_id": "C024",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C025",
+  "client_id": "C025",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C026",
+  "client_id": "C026",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 60,
+    "min_pct": 50,
+    "max_pct": 70
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 35,
+    "min_pct": 25,
+    "max_pct": 45
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C027",
+  "client_id": "C027",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C028",
+  "client_id": "C028",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C029",
+  "client_id": "C029",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 55,
+    "min_pct": 45,
+    "max_pct": 65
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 30,
+    "min_pct": 20,
+    "max_pct": 40
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C030",
+  "client_id": "C030",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C031",
+  "client_id": "C031",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 40,
+    "min_pct": 30,
+    "max_pct": 50
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 45,
+    "min_pct": 35,
+    "max_pct": 55
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C032",
+  "client_id": "C032",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C033",
+  "client_id": "C033",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 80,
+    "min_pct": 70,
+    "max_pct": 90
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 15,
+    "min_pct": 5,
+    "max_pct": 25
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 5,
+    "min_pct": 0,
+    "max_pct": 15
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "IPS",
+  "sk": "IPS_C034",
+  "client_id": "C034",
+  "effective_date": "2025-01-01",
+  "rebalance_threshold_pct": 5.0,
+  "constraints": "no leverage; no single position > 25%",
+  "targets": [
+   {
+    "asset_class": "Equity",
+    "target_pct": 70,
+    "min_pct": 60,
+    "max_pct": 80
+   },
+   {
+    "asset_class": "Fixed Income",
+    "target_pct": 20,
+    "min_pct": 10,
+    "max_pct": 30
+   },
+   {
+    "asset_class": "Cash",
+    "target_pct": 10,
+    "min_pct": 0,
+    "max_pct": 20
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ }
+]

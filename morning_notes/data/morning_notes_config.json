@@ -1,0 +1,35 @@
+{
+  "advisor_id": "default",
+  "sectors": [
+    "Macro",
+    "Equities",
+    "Fixed Income",
+    "Tech"
+  ],
+  "tickers": [],
+  "geography": "US",
+  "tone": "brief",
+  "sections": {
+    "earnings_table": false,
+    "key_events": true,
+    "macro_rates": true,
+    "overnight": true,
+    "top_call": true,
+    "trade_ideas": false
+  },
+  "opinion": "balanced",
+  "schedule": {
+    "afternoon_time": "13:00",
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "frequency": "once",
+    "morning_time": "06:30",
+    "paused": false,
+    "timezone": "US/Eastern"
+  }
+}

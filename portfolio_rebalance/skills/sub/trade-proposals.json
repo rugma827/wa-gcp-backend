@@ -1,0 +1,13 @@
+{
+    "command": "/trade-proposals",
+    "description": "Generate Option A trade recommendations and simulate post-trade allocation",
+    "tools_required": ["get_portfolio_data", "calculate_portfolio_drift", "check_portfolio_compliance", "generate_rebalancing_proposals", "simulate_rebalance"],
+    "output_contract": {
+        "option_a_trades": "list of trade objects with fund_id, action, trade_amount, rationale, estimated_tax",
+        "total_buy": "float",
+        "total_sell": "float",
+        "total_tax": "float",
+        "simulation": "before/after allocation comparison"
+    },
+    "agent_instructions": "Call generate_rebalancing_proposals to get Option A trades. Then call simulate_rebalance with those trades to get the projected after-allocation. Return both results. Do not interpret or summarise — return raw tool output only."
+}

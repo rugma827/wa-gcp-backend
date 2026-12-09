@@ -1,0 +1,11 @@
+{
+    "command": "/post-trade-sim",
+    "description": "Simulate portfolio allocation after a proposed set of trades",
+    "tools_required": ["simulate_rebalance"],
+    "output_contract": {
+        "before_total_value": "float",
+        "after_total_value": "float",
+        "allocation_comparison": "list of {category, target, after_weight} — confirms IPS compliance post-trade"
+    },
+    "agent_instructions": "Call simulate_rebalance with the provided trades list. Return the full simulation result showing before/after total value and allocation comparison. Do not interpret or summarise — return raw tool output only."
+}

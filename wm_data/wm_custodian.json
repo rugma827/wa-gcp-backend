@@ -1,0 +1,2898 @@
+[
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C005_1",
+  "client_id": "C005",
+  "type": "brokerage",
+  "balance": 1240200,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C005_2",
+  "client_id": "C005",
+  "type": "cash_mmkt",
+  "balance": 349800,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C012_1",
+  "client_id": "C012",
+  "type": "brokerage",
+  "balance": 510000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C012_2",
+  "client_id": "C012",
+  "type": "cash_mmkt",
+  "balance": 340000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_HARG_1",
+  "client_id": "15634602",
+  "type": "brokerage",
+  "balance": 552000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_HARG_2",
+  "client_id": "15634602",
+  "type": "cash_mmkt",
+  "balance": 25000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_MORG_1",
+  "client_id": "15600001",
+  "type": "brokerage",
+  "balance": 476900,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_MORG_2",
+  "client_id": "15600001",
+  "type": "cash_mmkt",
+  "balance": 25100,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_PAI_1",
+  "client_id": "15678284",
+  "type": "brokerage",
+  "balance": 381669,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_JENK_1",
+  "client_id": "C013",
+  "type": "brokerage",
+  "balance": 2910000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_WILL_1",
+  "client_id": "15740900",
+  "type": "brokerage",
+  "balance": 49229,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_MARC_1",
+  "client_id": "15623828",
+  "type": "brokerage",
+  "balance": 38785,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_DAVIS_1",
+  "client_id": "15628767",
+  "type": "brokerage",
+  "balance": 90684,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_BARC_1",
+  "client_id": "15699772",
+  "type": "brokerage",
+  "balance": 54947,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C021_1",
+  "client_id": "C021",
+  "type": "brokerage",
+  "balance": 1240200,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C021_2",
+  "client_id": "C021",
+  "type": "cash_mmkt",
+  "balance": 349800,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C022_1",
+  "client_id": "C022",
+  "type": "brokerage",
+  "balance": 510000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C022_2",
+  "client_id": "C022",
+  "type": "cash_mmkt",
+  "balance": 340000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C023_1",
+  "client_id": "C023",
+  "type": "brokerage",
+  "balance": 2910000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C023_2",
+  "client_id": "C023",
+  "type": "cash_mmkt",
+  "balance": 90000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C024_1",
+  "client_id": "C024",
+  "type": "brokerage",
+  "balance": 37905,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C025_1",
+  "client_id": "C025",
+  "type": "brokerage",
+  "balance": 92804,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C026_1",
+  "client_id": "C026",
+  "type": "brokerage",
+  "balance": 563953,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C026_2",
+  "client_id": "C026",
+  "type": "cash_mmkt",
+  "balance": 25000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C027_1",
+  "client_id": "C027",
+  "type": "brokerage",
+  "balance": 47189,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C028_1",
+  "client_id": "C028",
+  "type": "brokerage",
+  "balance": 475000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C028_2",
+  "client_id": "C028",
+  "type": "cash_mmkt",
+  "balance": 25000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C029_1",
+  "client_id": "C029",
+  "type": "brokerage",
+  "balance": 362700,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C030_1",
+  "client_id": "C030",
+  "type": "brokerage",
+  "balance": 79785,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C031_1",
+  "client_id": "C031",
+  "type": "brokerage",
+  "balance": 736000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C031_2",
+  "client_id": "C031",
+  "type": "cash_mmkt",
+  "balance": 184000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C032_1",
+  "client_id": "C032",
+  "type": "brokerage",
+  "balance": 124000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C032_2",
+  "client_id": "C032",
+  "type": "cash_mmkt",
+  "balance": 186000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C033_1",
+  "client_id": "C033",
+  "type": "brokerage",
+  "balance": 1377500,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C033_2",
+  "client_id": "C033",
+  "type": "cash_mmkt",
+  "balance": 72500,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C034_1",
+  "client_id": "C034",
+  "type": "brokerage",
+  "balance": 3780000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ACCOUNT",
+  "sk": "ACC_C034_2",
+  "client_id": "C034",
+  "type": "cash_mmkt",
+  "balance": 420000,
+  "currency": "USD",
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_FSPGX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "FSPGX",
+  "market_value": 104955,
+  "cost_basis": 62920,
+  "weight_pct": 18.19,
+  "target_pct": 15.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 62973.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 41982.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_AGTHX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "AGTHX",
+  "market_value": 55368,
+  "cost_basis": 55368,
+  "weight_pct": 9.6,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 33220.8,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 22147.2,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_AIVSX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "AIVSX",
+  "market_value": 52884,
+  "cost_basis": 52884,
+  "weight_pct": 9.17,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 31730.4,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 21153.6,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_AEPGX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "AEPGX",
+  "market_value": 81717,
+  "cost_basis": 71000,
+  "weight_pct": 14.16,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 49030.2,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 32686.8,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_ANWPX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "ANWPX",
+  "market_value": 35103,
+  "cost_basis": 33000,
+  "weight_pct": 6.08,
+  "target_pct": 5.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 21061.8,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 14041.2,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_AMECX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "AMECX",
+  "market_value": 51959,
+  "cost_basis": 51959,
+  "weight_pct": 9.01,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 31175.4,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 20783.6,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_ABNDX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "ABNDX",
+  "market_value": 109301,
+  "cost_basis": 125199,
+  "weight_pct": 18.94,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 65580.6,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 43720.4,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_CWBFX",
+  "account_id": "ACC_HARG_1",
+  "instrument_id": "CWBFX",
+  "market_value": 60713,
+  "cost_basis": 78751,
+  "weight_pct": 10.52,
+  "target_pct": 15.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 36427.8,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 24285.2,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_HARG_CASH",
+  "account_id": "ACC_HARG_2",
+  "instrument_id": "CASH",
+  "market_value": 25000,
+  "cost_basis": 25000,
+  "weight_pct": 4.33,
+  "target_pct": 5.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 15000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 10000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_NXRA",
+  "account_id": "ACC_C005_1",
+  "instrument_id": "NXRA",
+  "market_value": 286200,
+  "cost_basis": 245000,
+  "weight_pct": 18.0,
+  "target_pct": 0.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 171720.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 114480.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_FSPGX",
+  "account_id": "ACC_C005_1",
+  "instrument_id": "FSPGX",
+  "market_value": 350000,
+  "cost_basis": 300000,
+  "weight_pct": 22.0,
+  "target_pct": 25.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 210000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 140000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_VFIAX",
+  "account_id": "ACC_C005_1",
+  "instrument_id": "VFIAX",
+  "market_value": 300000,
+  "cost_basis": 260000,
+  "weight_pct": 18.87,
+  "target_pct": 25.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 180000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 120000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_VTIAX",
+  "account_id": "ACC_C005_1",
+  "instrument_id": "VTIAX",
+  "market_value": 200000,
+  "cost_basis": 190000,
+  "weight_pct": 12.58,
+  "target_pct": 15.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 120000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 80000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_QQQ",
+  "account_id": "ACC_C005_1",
+  "instrument_id": "QQQ",
+  "market_value": 104000,
+  "cost_basis": 95480,
+  "weight_pct": 6.54,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 62400.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 41600.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C005_MMKT",
+  "account_id": "ACC_C005_2",
+  "instrument_id": "MMKT",
+  "market_value": 349800,
+  "cost_basis": 349800,
+  "weight_pct": 22.0,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 209880.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 139920.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C012_VFIAX",
+  "account_id": "ACC_C012_1",
+  "instrument_id": "VFIAX",
+  "market_value": 250000,
+  "cost_basis": 220000,
+  "weight_pct": 29.41,
+  "target_pct": 40.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 150000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 100000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C012_QQQ",
+  "account_id": "ACC_C012_1",
+  "instrument_id": "QQQ",
+  "market_value": 160000,
+  "cost_basis": 130000,
+  "weight_pct": 18.82,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 96000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 64000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C012_VYM",
+  "account_id": "ACC_C012_1",
+  "instrument_id": "VYM",
+  "market_value": 100000,
+  "cost_basis": 95000,
+  "weight_pct": 11.76,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 60000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 40000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C012_MMKT",
+  "account_id": "ACC_C012_2",
+  "instrument_id": "MMKT",
+  "market_value": 340000,
+  "cost_basis": 340000,
+  "weight_pct": 40.0,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 204000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 136000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MORG_FSPGX",
+  "account_id": "ACC_MORG_1",
+  "instrument_id": "FSPGX",
+  "market_value": 120000,
+  "cost_basis": 108000,
+  "weight_pct": 23.9,
+  "target_pct": 25.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 72000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 48000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MORG_XLI",
+  "account_id": "ACC_MORG_1",
+  "instrument_id": "XLI",
+  "market_value": 120480,
+  "cost_basis": 130000,
+  "weight_pct": 24.0,
+  "target_pct": 15.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 72288.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 48192.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MORG_ABNDX",
+  "account_id": "ACC_MORG_1",
+  "instrument_id": "ABNDX",
+  "market_value": 150600,
+  "cost_basis": 160000,
+  "weight_pct": 30.0,
+  "target_pct": 35.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 90360.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 60240.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MORG_AEPGX",
+  "account_id": "ACC_MORG_1",
+  "instrument_id": "AEPGX",
+  "market_value": 85820,
+  "cost_basis": 80000,
+  "weight_pct": 17.1,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 51492.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 34328.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MORG_CASH",
+  "account_id": "ACC_MORG_2",
+  "instrument_id": "CASH",
+  "market_value": 25100,
+  "cost_basis": 25100,
+  "weight_pct": 5.0,
+  "target_pct": 5.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 15060.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 10040.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_PAI_VFIAX",
+  "account_id": "ACC_PAI_1",
+  "instrument_id": "VFIAX",
+  "market_value": 140000,
+  "cost_basis": 128000,
+  "weight_pct": 35.9,
+  "target_pct": 40.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 84000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 56000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_PAI_ABNDX",
+  "account_id": "ACC_PAI_1",
+  "instrument_id": "ABNDX",
+  "market_value": 136500,
+  "cost_basis": 140000,
+  "weight_pct": 35.0,
+  "target_pct": 35.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 81900.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 54600.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_PAI_AEPGX",
+  "account_id": "ACC_PAI_1",
+  "instrument_id": "AEPGX",
+  "market_value": 105169,
+  "cost_basis": 95000,
+  "weight_pct": 26.97,
+  "target_pct": 25.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 63101.4,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 42067.6,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_JENK_QQQ",
+  "account_id": "ACC_JENK_1",
+  "instrument_id": "QQQ",
+  "market_value": 1200000,
+  "cost_basis": 800000,
+  "weight_pct": 40.0,
+  "target_pct": 40.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 720000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 480000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_JENK_FSPGX",
+  "account_id": "ACC_JENK_1",
+  "instrument_id": "FSPGX",
+  "market_value": 900000,
+  "cost_basis": 650000,
+  "weight_pct": 30.0,
+  "target_pct": 30.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 540000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 360000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_JENK_VTIAX",
+  "account_id": "ACC_JENK_1",
+  "instrument_id": "VTIAX",
+  "market_value": 600000,
+  "cost_basis": 560000,
+  "weight_pct": 20.0,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 360000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 240000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_JENK_AGTHX",
+  "account_id": "ACC_JENK_1",
+  "instrument_id": "AGTHX",
+  "market_value": 210000,
+  "cost_basis": 180000,
+  "weight_pct": 7.0,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 126000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 84000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_WILL_QQQ",
+  "account_id": "ACC_WILL_1",
+  "instrument_id": "QQQ",
+  "market_value": 28000,
+  "cost_basis": 20000,
+  "weight_pct": 53.4,
+  "target_pct": 10.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 16800.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 11200.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_WILL_FSPGX",
+  "account_id": "ACC_WILL_1",
+  "instrument_id": "FSPGX",
+  "market_value": 18000,
+  "cost_basis": 14000,
+  "weight_pct": 34.33,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 10800.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 7200.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_WILL_VBTLX",
+  "account_id": "ACC_WILL_1",
+  "instrument_id": "VBTLX",
+  "market_value": 3229,
+  "cost_basis": 3500,
+  "weight_pct": 6.16,
+  "target_pct": 60.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 1937.4,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 1291.6,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MARC_VBTLX",
+  "account_id": "ACC_MARC_1",
+  "instrument_id": "VBTLX",
+  "market_value": 27000,
+  "cost_basis": 27000,
+  "weight_pct": 65.56,
+  "target_pct": 60.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 16200.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 10800.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MARC_VYM",
+  "account_id": "ACC_MARC_1",
+  "instrument_id": "VYM",
+  "market_value": 11785,
+  "cost_basis": 11000,
+  "weight_pct": 28.62,
+  "target_pct": 30.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 7071.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 4714.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_DAVIS_FSPGX",
+  "account_id": "ACC_DAVIS_1",
+  "instrument_id": "FSPGX",
+  "market_value": 54000,
+  "cost_basis": 40000,
+  "weight_pct": 54.12,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 32400.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 21600.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_DAVIS_VBTLX",
+  "account_id": "ACC_DAVIS_1",
+  "instrument_id": "VBTLX",
+  "market_value": 27000,
+  "cost_basis": 28000,
+  "weight_pct": 27.06,
+  "target_pct": 55.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 16200.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 10800.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_DAVIS_VYM",
+  "account_id": "ACC_DAVIS_1",
+  "instrument_id": "VYM",
+  "market_value": 9684,
+  "cost_basis": 9000,
+  "weight_pct": 9.7,
+  "target_pct": 20.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 5810.4,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 3873.6,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_BARC_QQQ",
+  "account_id": "ACC_BARC_1",
+  "instrument_id": "QQQ",
+  "market_value": 30000,
+  "cost_basis": 24000,
+  "weight_pct": 54.6,
+  "target_pct": 50.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 18000.0,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 12000.0,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_BARC_FSPGX",
+  "account_id": "ACC_BARC_1",
+  "instrument_id": "FSPGX",
+  "market_value": 24947,
+  "cost_basis": 20000,
+  "weight_pct": 45.4,
+  "target_pct": 50.0,
+  "tax_lots": [
+   {
+    "lot": 1,
+    "qty_value": 14968.2,
+    "acquired": "2024-05-10"
+   },
+   {
+    "lot": 2,
+    "qty_value": 9978.8,
+    "acquired": "2025-02-18"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_AGTHX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "AGTHX",
+  "market_value": 189312,
+  "cost_basis": 148800,
+  "weight_pct": 11.53,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_FSPGX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "FSPGX",
+  "market_value": 239220,
+  "cost_basis": 162000,
+  "weight_pct": 14.57,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_MMKT",
+  "account_id": "ACC_C021_2",
+  "instrument_id": "MMKT",
+  "market_value": 349800,
+  "cost_basis": 349800,
+  "weight_pct": 21.3,
+  "target_pct": 22.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_RAEFX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "RAEFX",
+  "market_value": 179520,
+  "cost_basis": 142800,
+  "weight_pct": 10.93,
+  "target_pct": 12.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_RIDHX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "RIDHX",
+  "market_value": 45084,
+  "cost_basis": 36720,
+  "weight_pct": 2.75,
+  "target_pct": 3.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_RIGIX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "RIGIX",
+  "market_value": 75222,
+  "cost_basis": 59700,
+  "weight_pct": 4.58,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_RLEFX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "RLEFX",
+  "market_value": 29925,
+  "cost_basis": 24700,
+  "weight_pct": 1.82,
+  "target_pct": 2.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_RMFHX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "RMFHX",
+  "market_value": 188640,
+  "cost_basis": 151200,
+  "weight_pct": 11.49,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_VFIAX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "VFIAX",
+  "market_value": 225400,
+  "cost_basis": 193200,
+  "weight_pct": 13.72,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C021_VTIAX",
+  "account_id": "ACC_C021_1",
+  "instrument_id": "VTIAX",
+  "market_value": 120250,
+  "cost_basis": 96200,
+  "weight_pct": 7.32,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_ABNDX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "ABNDX",
+  "market_value": 112464,
+  "cost_basis": 133650,
+  "weight_pct": 11.18,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_FBALX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "FBALX",
+  "market_value": 42483,
+  "cost_basis": 35280,
+  "weight_pct": 4.22,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_FSPGX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "FSPGX",
+  "market_value": 170112,
+  "cost_basis": 115200,
+  "weight_pct": 16.91,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_MMKT",
+  "account_id": "ACC_C022_2",
+  "instrument_id": "MMKT",
+  "market_value": 340000,
+  "cost_basis": 340000,
+  "weight_pct": 33.8,
+  "target_pct": 40.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_VFIAX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "VFIAX",
+  "market_value": 213150,
+  "cost_basis": 174000,
+  "weight_pct": 21.19,
+  "target_pct": 25.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_VTIAX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "VTIAX",
+  "market_value": 85150,
+  "cost_basis": 68120,
+  "weight_pct": 8.47,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C022_VWIAX",
+  "account_id": "ACC_C022_1",
+  "instrument_id": "VWIAX",
+  "market_value": 42470,
+  "cost_basis": 36960,
+  "weight_pct": 4.22,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_ABNDX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "ABNDX",
+  "market_value": 210160,
+  "cost_basis": 249750,
+  "weight_pct": 7.0,
+  "target_pct": 7.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_AEPGX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "AEPGX",
+  "market_value": 240106,
+  "cost_basis": 182880,
+  "weight_pct": 8.0,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_AGTHX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "AGTHX",
+  "market_value": 450405,
+  "cost_basis": 314050,
+  "weight_pct": 15.01,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_CASH",
+  "account_id": "ACC_C023_2",
+  "instrument_id": "CASH",
+  "market_value": 90000,
+  "cost_basis": 90000,
+  "weight_pct": 3.0,
+  "target_pct": 3.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_FSPGX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "FSPGX",
+  "market_value": 600708,
+  "cost_basis": 352560,
+  "weight_pct": 20.01,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_RAEFX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "RAEFX",
+  "market_value": 149952,
+  "cost_basis": 119280,
+  "weight_pct": 5.0,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_RIDHX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "RIDHX",
+  "market_value": 60112,
+  "cost_basis": 48960,
+  "weight_pct": 2.0,
+  "target_pct": 2.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_VFIAX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "VFIAX",
+  "market_value": 749700,
+  "cost_basis": 581400,
+  "weight_pct": 24.98,
+  "target_pct": 25.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_VSCSX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "VSCSX",
+  "market_value": 90055,
+  "cost_basis": 87150,
+  "weight_pct": 3.0,
+  "target_pct": 3.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C023_VTIAX",
+  "account_id": "ACC_C023_1",
+  "instrument_id": "VTIAX",
+  "market_value": 360100,
+  "cost_basis": 265920,
+  "weight_pct": 12.0,
+  "target_pct": 12.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_ABNDX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "ABNDX",
+  "market_value": 11496,
+  "cost_basis": 13156,
+  "weight_pct": 27.08,
+  "target_pct": 28.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_CASH",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "CASH",
+  "market_value": 3280,
+  "cost_basis": 3280,
+  "weight_pct": 7.73,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_RMFHX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "RMFHX",
+  "market_value": 3301,
+  "cost_basis": 2772,
+  "weight_pct": 7.78,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_VFIAX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "VFIAX",
+  "market_value": 8330,
+  "cost_basis": 6970,
+  "weight_pct": 19.62,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_VSCSX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "VSCSX",
+  "market_value": 6152,
+  "cost_basis": 5954,
+  "weight_pct": 14.49,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_VSMGX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "VSMGX",
+  "market_value": 4928,
+  "cost_basis": 4128,
+  "weight_pct": 11.61,
+  "target_pct": 12.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C024_VWIAX",
+  "account_id": "ACC_C024_1",
+  "instrument_id": "VWIAX",
+  "market_value": 2086,
+  "cost_basis": 1848,
+  "weight_pct": 4.91,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_ABNDX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "ABNDX",
+  "market_value": 19937,
+  "cost_basis": 23166,
+  "weight_pct": 21.01,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_CASH",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "CASH",
+  "market_value": 6980,
+  "cost_basis": 6980,
+  "weight_pct": 7.36,
+  "target_pct": 7.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_CWBFX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "CWBFX",
+  "market_value": 9971,
+  "cost_basis": 12340,
+  "weight_pct": 10.51,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_FSPGX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "FSPGX",
+  "market_value": 14973,
+  "cost_basis": 10140,
+  "weight_pct": 15.78,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_VFIAX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "VFIAX",
+  "market_value": 20090,
+  "cost_basis": 16400,
+  "weight_pct": 21.18,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_VSCSX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "VSCSX",
+  "market_value": 4980,
+  "cost_basis": 4820,
+  "weight_pct": 5.25,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_VTIAX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "VTIAX",
+  "market_value": 9978,
+  "cost_basis": 7982,
+  "weight_pct": 10.52,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C025_VWIAX",
+  "account_id": "ACC_C025_1",
+  "instrument_id": "VWIAX",
+  "market_value": 7963,
+  "cost_basis": 6930,
+  "weight_pct": 8.39,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_ABNDX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "ABNDX",
+  "market_value": 109397,
+  "cost_basis": 127116,
+  "weight_pct": 18.57,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_AEPGX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "AEPGX",
+  "market_value": 85959,
+  "cost_basis": 70928,
+  "weight_pct": 14.6,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_AGTHX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "AGTHX",
+  "market_value": 57188,
+  "cost_basis": 45675,
+  "weight_pct": 9.71,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_AIVSX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "AIVSX",
+  "market_value": 54797,
+  "cost_basis": 47410,
+  "weight_pct": 9.3,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_AMECX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "AMECX",
+  "market_value": 52575,
+  "cost_basis": 46152,
+  "weight_pct": 8.93,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_ANWPX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "ANWPX",
+  "market_value": 36230,
+  "cost_basis": 22950,
+  "weight_pct": 6.15,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_CASH",
+  "account_id": "ACC_C026_2",
+  "instrument_id": "CASH",
+  "market_value": 25000,
+  "cost_basis": 25000,
+  "weight_pct": 4.24,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_CWBFX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "CWBFX",
+  "market_value": 60600,
+  "cost_basis": 78750,
+  "weight_pct": 10.29,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C026_FSPGX",
+  "account_id": "ACC_C026_1",
+  "instrument_id": "FSPGX",
+  "market_value": 107206,
+  "cost_basis": 62920,
+  "weight_pct": 18.2,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_ABNDX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "ABNDX",
+  "market_value": 15734,
+  "cost_basis": 18005,
+  "weight_pct": 31.64,
+  "target_pct": 30.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_CASH",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "CASH",
+  "market_value": 5240,
+  "cost_basis": 5240,
+  "weight_pct": 10.54,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_CWBFX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "CWBFX",
+  "market_value": 5236,
+  "cost_basis": 6156,
+  "weight_pct": 10.53,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_VFIAX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "VFIAX",
+  "market_value": 7840,
+  "cost_basis": 6720,
+  "weight_pct": 15.77,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_VSCSX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "VSCSX",
+  "market_value": 7855,
+  "cost_basis": 7602,
+  "weight_pct": 15.8,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_VSMGX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "VSMGX",
+  "market_value": 5233,
+  "cost_basis": 4384,
+  "weight_pct": 10.52,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C027_VWIAX",
+  "account_id": "ACC_C027_1",
+  "instrument_id": "VWIAX",
+  "market_value": 2591,
+  "cost_basis": 2378,
+  "weight_pct": 5.21,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_ABNDX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "ABNDX",
+  "market_value": 99968,
+  "cost_basis": 118800,
+  "weight_pct": 21.2,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_AEPGX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "AEPGX",
+  "market_value": 37182,
+  "cost_basis": 29500,
+  "weight_pct": 7.88,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_AGTHX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "AGTHX",
+  "market_value": 44173,
+  "cost_basis": 33600,
+  "weight_pct": 9.37,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_AIVSX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "AIVSX",
+  "market_value": 41956,
+  "cost_basis": 34320,
+  "weight_pct": 8.9,
+  "target_pct": 9.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_AMECX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "AMECX",
+  "market_value": 37729,
+  "cost_basis": 30360,
+  "weight_pct": 8.0,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_ANWPX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "ANWPX",
+  "market_value": 32678,
+  "cost_basis": 22080,
+  "weight_pct": 6.93,
+  "target_pct": 7.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_CASH",
+  "account_id": "ACC_C028_2",
+  "instrument_id": "CASH",
+  "market_value": 25000,
+  "cost_basis": 25000,
+  "weight_pct": 5.3,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_CWBFX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "CWBFX",
+  "market_value": 63024,
+  "cost_basis": 78000,
+  "weight_pct": 13.36,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C028_FSPGX",
+  "account_id": "ACC_C028_1",
+  "instrument_id": "FSPGX",
+  "market_value": 89929,
+  "cost_basis": 64960,
+  "weight_pct": 19.07,
+  "target_pct": 18.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_ABNDX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "ABNDX",
+  "market_value": 72704,
+  "cost_basis": 84480,
+  "weight_pct": 18.26,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_AGTHX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "AGTHX",
+  "market_value": 40229,
+  "cost_basis": 31620,
+  "weight_pct": 10.1,
+  "target_pct": 11.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_AMECX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "AMECX",
+  "market_value": 28707,
+  "cost_basis": 23100,
+  "weight_pct": 7.21,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_CASH",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "CASH",
+  "market_value": 27300,
+  "cost_basis": 27300,
+  "weight_pct": 6.86,
+  "target_pct": 7.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_CWBFX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "CWBFX",
+  "market_value": 35552,
+  "cost_basis": 45100,
+  "weight_pct": 8.93,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_RAEFX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "RAEFX",
+  "market_value": 44000,
+  "cost_basis": 35000,
+  "weight_pct": 11.05,
+  "target_pct": 12.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_VFIAX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "VFIAX",
+  "market_value": 75950,
+  "cost_basis": 58900,
+  "weight_pct": 19.08,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_VSCSX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "VSCSX",
+  "market_value": 18445,
+  "cost_basis": 17850,
+  "weight_pct": 4.63,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C029_VTIAX",
+  "account_id": "ACC_C029_1",
+  "instrument_id": "VTIAX",
+  "market_value": 55250,
+  "cost_basis": 44200,
+  "weight_pct": 13.88,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_ABNDX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "ABNDX",
+  "market_value": 17097,
+  "cost_basis": 19866,
+  "weight_pct": 21.08,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_AGTHX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "AGTHX",
+  "market_value": 8519,
+  "cost_basis": 6480,
+  "weight_pct": 10.5,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_AMECX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "AMECX",
+  "market_value": 6835,
+  "cost_basis": 5500,
+  "weight_pct": 8.43,
+  "target_pct": 8.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_CASH",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "CASH",
+  "market_value": 5990,
+  "cost_basis": 5990,
+  "weight_pct": 7.39,
+  "target_pct": 7.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_CWBFX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "CWBFX",
+  "market_value": 8549,
+  "cost_basis": 10580,
+  "weight_pct": 10.54,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_FSPGX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "FSPGX",
+  "market_value": 17100,
+  "cost_basis": 10808,
+  "weight_pct": 21.08,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_VFIAX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "VFIAX",
+  "market_value": 12740,
+  "cost_basis": 10140,
+  "weight_pct": 15.71,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C030_VSCSX",
+  "account_id": "ACC_C030_1",
+  "instrument_id": "VSCSX",
+  "market_value": 4275,
+  "cost_basis": 4137,
+  "weight_pct": 5.27,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C031_ABNDX",
+  "account_id": "ACC_C031_1",
+  "instrument_id": "ABNDX",
+  "market_value": 395600,
+  "cost_basis": 460000,
+  "weight_pct": 43.0,
+  "target_pct": 40.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C031_CASH",
+  "account_id": "ACC_C031_2",
+  "instrument_id": "CASH",
+  "market_value": 184000,
+  "cost_basis": 184000,
+  "weight_pct": 20.0,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C031_FBALX",
+  "account_id": "ACC_C031_1",
+  "instrument_id": "FBALX",
+  "market_value": 92000,
+  "cost_basis": 85000,
+  "weight_pct": 10.0,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C031_VHYAX",
+  "account_id": "ACC_C031_1",
+  "instrument_id": "VHYAX",
+  "market_value": 110400,
+  "cost_basis": 115000,
+  "weight_pct": 12.0,
+  "target_pct": 15.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C031_VWIAX",
+  "account_id": "ACC_C031_1",
+  "instrument_id": "VWIAX",
+  "market_value": 138000,
+  "cost_basis": 120000,
+  "weight_pct": 15.0,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C032_FNILX",
+  "account_id": "ACC_C032_1",
+  "instrument_id": "FNILX",
+  "market_value": 46500,
+  "cost_basis": 40000,
+  "weight_pct": 15.0,
+  "target_pct": 30.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C032_MMKT",
+  "account_id": "ACC_C032_2",
+  "instrument_id": "MMKT",
+  "market_value": 186000,
+  "cost_basis": 186000,
+  "weight_pct": 60.0,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C032_VFIAX",
+  "account_id": "ACC_C032_1",
+  "instrument_id": "VFIAX",
+  "market_value": 62000,
+  "cost_basis": 55000,
+  "weight_pct": 20.0,
+  "target_pct": 40.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C033_ABNDX",
+  "account_id": "ACC_C033_1",
+  "instrument_id": "ABNDX",
+  "market_value": 391250,
+  "cost_basis": 450000,
+  "weight_pct": 27.0,
+  "target_pct": 30.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C033_CASH",
+  "account_id": "ACC_C033_2",
+  "instrument_id": "CASH",
+  "market_value": 72500,
+  "cost_basis": 72500,
+  "weight_pct": 5.0,
+  "target_pct": 5.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C033_VFIAX",
+  "account_id": "ACC_C033_1",
+  "instrument_id": "VFIAX",
+  "market_value": 481250,
+  "cost_basis": 390000,
+  "weight_pct": 33.2,
+  "target_pct": 35.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C033_VGK",
+  "account_id": "ACC_C033_1",
+  "instrument_id": "VGK",
+  "market_value": 145000,
+  "cost_basis": 130000,
+  "weight_pct": 10.0,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C033_VTIAX",
+  "account_id": "ACC_C033_1",
+  "instrument_id": "VTIAX",
+  "market_value": 290000,
+  "cost_basis": 255000,
+  "weight_pct": 20.0,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C034_AAPL",
+  "account_id": "ACC_C034_1",
+  "instrument_id": "AAPL",
+  "market_value": 2016000,
+  "cost_basis": 1200000,
+  "weight_pct": 48.0,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C034_ABNDX",
+  "account_id": "ACC_C034_1",
+  "instrument_id": "ABNDX",
+  "market_value": 420000,
+  "cost_basis": 490000,
+  "weight_pct": 10.0,
+  "target_pct": 20.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C034_FSPGX",
+  "account_id": "ACC_C034_1",
+  "instrument_id": "FSPGX",
+  "market_value": 504000,
+  "cost_basis": 380000,
+  "weight_pct": 12.0,
+  "target_pct": 25.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C034_MMKT",
+  "account_id": "ACC_C034_2",
+  "instrument_id": "MMKT",
+  "market_value": 420000,
+  "cost_basis": 420000,
+  "weight_pct": 10.0,
+  "target_pct": 10.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_C034_VFIAX",
+  "account_id": "ACC_C034_1",
+  "instrument_id": "VFIAX",
+  "market_value": 420000,
+  "cost_basis": 340000,
+  "weight_pct": 10.0,
+  "target_pct": 25.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "HOLDING",
+  "sk": "H_MARC_DEMO",
+  "account_id": "ACC_MARC_1",
+  "instrument_id": "QQQ",
+  "market_value": 55000,
+  "cost_basis": 55000,
+  "weight_pct": 58.6,
+  "target_pct": 0.0,
+  "tax_lots": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "FSPGX",
+  "name": "Fidelity Large Cap Growth Index",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.42
+   },
+   {
+    "sector": "Industrial",
+    "weight": 0.1
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.04
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "AGTHX",
+  "name": "American Funds Growth Fund of America",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.34
+   },
+   {
+    "sector": "Industrial",
+    "weight": 0.08
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "AIVSX",
+  "name": "American Funds Investment Co of America",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.22
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.07
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "AEPGX",
+  "name": "American Funds EuroPacific Growth",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.18
+   },
+   {
+    "sector": "Industrial",
+    "weight": 0.12
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.06
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "ANWPX",
+  "name": "American Funds New Perspective",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.28
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "AMECX",
+  "name": "American Funds Income Fund of America",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "ABNDX",
+  "name": "American Funds Bond Fund of America",
+  "asset_class": "Fixed Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "CWBFX",
+  "name": "American Funds Capital World Bond",
+  "asset_class": "Fixed Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VFIAX",
+  "name": "Vanguard 500 Index",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.3
+   },
+   {
+    "sector": "Industrial",
+    "weight": 0.09
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.04
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VTIAX",
+  "name": "Vanguard Total Intl Stock Index",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.14
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.05
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VBTLX",
+  "name": "Vanguard Total Bond Market Index",
+  "asset_class": "Fixed Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "QQQ",
+  "name": "Invesco QQQ Trust",
+  "asset_class": "Equity",
+  "instrument_type": "etf",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.58
+   },
+   {
+    "sector": "Industrial",
+    "weight": 0.06
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.01
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VYM",
+  "name": "Vanguard High Dividend Yield ETF",
+  "asset_class": "Equity",
+  "instrument_type": "etf",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 0.08
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.09
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "XLI",
+  "name": "Industrial Select Sector SPDR",
+  "asset_class": "Equity",
+  "instrument_type": "etf",
+  "sector_exposure": [
+   {
+    "sector": "Industrial",
+    "weight": 0.95
+   },
+   {
+    "sector": "Energy",
+    "weight": 0.02
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "NXRA",
+  "name": "Nexora Systems Inc (employer stock)",
+  "asset_class": "Equity",
+  "instrument_type": "stock",
+  "sector_exposure": [
+   {
+    "sector": "Technology",
+    "weight": 1.0
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "MMKT",
+  "name": "Money Market Fund",
+  "asset_class": "Cash",
+  "instrument_type": "cash",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "CASH",
+  "name": "Cash / Money Market",
+  "asset_class": "Cash",
+  "instrument_type": "cash",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "AAPL",
+  "name": "Apple Inc",
+  "asset_class": "Equity",
+  "instrument_type": "stock",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "FBALX",
+  "name": "Fidelity Balanced Fund",
+  "asset_class": "Balanced",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "FNILX",
+  "name": "Fidelity ZERO Large Cap Index",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "RAEFX",
+  "name": "AMCAP Fund",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "RIDHX",
+  "name": "Income Fund of America",
+  "asset_class": "Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "RIGIX",
+  "name": "International Growth and Income",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "RLEFX",
+  "name": "American Balanced Fund",
+  "asset_class": "Balanced",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "RMFHX",
+  "name": "American Mutual Fund",
+  "asset_class": "Equity",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VGK",
+  "name": "Vanguard FTSE Europe ETF",
+  "asset_class": "Equity",
+  "instrument_type": "etf",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VHYAX",
+  "name": "Vanguard High-Yield Corporate Fund",
+  "asset_class": "Fixed Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VSCSX",
+  "name": "Vanguard Short-Term Corporate Bond",
+  "asset_class": "Fixed Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VSMGX",
+  "name": "Vanguard LifeStrategy Moderate Growth",
+  "asset_class": "Balanced",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "INSTRUMENT",
+  "sk": "VWIAX",
+  "name": "Vanguard Wellesley Income",
+  "asset_class": "Income",
+  "instrument_type": "fund",
+  "sector_exposure": [],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "ISSUER",
+  "sk": "ISS_NXRA",
+  "name": "Nexora Systems Inc",
+  "sector": "Technology",
+  "updated_at": "2026-07-17T06:00:00Z"
+ }
+]

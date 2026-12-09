@@ -1,0 +1,10 @@
+{
+    "command": "/ips-compliance",
+    "description": "Check portfolio against IPS rules — asset-class band violations and fund concentration limits",
+    "tools_required": ["get_portfolio_data", "calculate_portfolio_drift", "check_portfolio_compliance"],
+    "output_contract": {
+        "compliant": "bool",
+        "violations": "list of {rule, detail} — empty if compliant"
+    },
+    "agent_instructions": "Call check_portfolio_compliance for the client. Return the full compliance result including compliant flag and violations list. Do not interpret or summarise — return raw tool output only."
+}

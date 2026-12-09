@@ -1,0 +1,530 @@
+[
+ {
+  "pk": "KYC",
+  "sk": "15600001",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-10",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate Growth",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15623828",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-24",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Low Risk",
+  "stated_risk_score": 0.11,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15628767",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-28",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Conservative",
+  "stated_risk_score": 0.02,
+  "stated_horizon": "short",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15634602",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-08",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Conservative",
+  "stated_risk_score": 0.2,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15678284",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-13",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.23,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15699772",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-07-16",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Aggressive",
+  "stated_risk_score": 0.44,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "15740900",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-20",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Conservative",
+  "stated_risk_score": 0.08,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C005",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-01",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Aggressive Growth",
+  "stated_risk_score": 0.55,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C012",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-05",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C013",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-16",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Aggressive Growth",
+  "stated_risk_score": 0.9,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C021",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-01",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate Growth",
+  "stated_risk_score": 0.55,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C022",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-05",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C023",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-16",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Aggressive Growth",
+  "stated_risk_score": 0.9,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C024",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-24",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Low Risk",
+  "stated_risk_score": 0.11,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C025",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-28",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.15,
+  "stated_horizon": "short",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C026",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-08",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate Growth",
+  "stated_risk_score": 0.55,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C027",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-07-20",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Conservative",
+  "stated_risk_score": 0.08,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C028",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-10",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate Growth",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C029",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-13",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.45,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C030",
+  "kyc_status": "Verified",
+  "last_verified_date": "2026-07-15",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "long",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C031",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-08-01",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Conservative Income",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C032",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-03-15",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Growth",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C033",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-06-10",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Moderate Growth",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ },
+ {
+  "pk": "KYC",
+  "sk": "C034",
+  "kyc_status": "Verified",
+  "last_verified_date": "2025-11-20",
+  "pep_flag": false,
+  "stated_risk_tolerance": "Aggressive Growth",
+  "stated_risk_score": 0.5,
+  "stated_horizon": "medium",
+  "screening": {
+   "sanctions": "clear",
+   "adverse_media": "clear",
+   "last_run": "2026-07-01"
+  },
+  "documents": [
+   {
+    "type": "passport",
+    "status": "on_file"
+   }
+  ],
+  "updated_at": "2026-07-17T06:00:00Z"
+ }
+]

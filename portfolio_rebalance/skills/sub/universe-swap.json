@@ -1,0 +1,10 @@
+{
+    "command": "/universe-swap",
+    "description": "Find low-cost ETF alternatives for overweight/underweight asset classes (Option B)",
+    "tools_required": ["get_universe_alternatives", "fetch_fund_universe_metrics", "get_ticker_info"],
+    "output_contract": {
+        "alternatives_by_asset_class": "dict keyed by asset class with list of alternative tickers and metrics",
+        "recommended_swaps": "list of {current_fund, alternative_fund, rationale, er_saving}"
+    },
+    "agent_instructions": "For each asset class that has drift, call get_universe_alternatives to get ETF candidates. Then call fetch_fund_universe_metrics for those tickers and get_ticker_info for price/metadata. Identify the best swap candidates by expense ratio and Sharpe ratio. Return alternatives and recommended swaps. Do not interpret or summarise — return raw tool output only."
+}

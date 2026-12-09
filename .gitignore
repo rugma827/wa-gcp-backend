@@ -1,3 +1,6 @@
+# IDE
+.vscode/
+
 # Python
 __pycache__/
 *.py[cod]
@@ -7,7 +10,9 @@ myenv/
 .env
 
 # Credentials
-*.json
+agentic-wealthadvisor-*.json
+portfolio_rebalance/_cache/
+temp/
 
 # Local folders
 _frontend/

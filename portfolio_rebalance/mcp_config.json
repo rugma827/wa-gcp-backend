@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "perplexity": {
+            "type": "sse",
+            "url": "${REBALANCE_MCP_URL}"
+        },
+        "portfolio-rebalance": {
+            "type": "sse",
+            "url": "${REBALANCE_MCP_URL}"
+        }
+    }
+}

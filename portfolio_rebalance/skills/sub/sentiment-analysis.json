@@ -1,0 +1,10 @@
+{
+    "command": "/sentiment-analysis",
+    "description": "Fetch 7-day rolling news sentiment for all funds held by the client",
+    "tools_required": ["analyze_portfolio_sentiment"],
+    "output_contract": {
+        "overall_sentiment_score": "float — negative < -0.05, positive > 0.05, neutral in between",
+        "by_fund": "dict keyed by fund_id with avg_sentiment_score and dominant_sentiment"
+    },
+    "agent_instructions": "Call analyze_portfolio_sentiment for the client. Return the full sentiment result including overall_sentiment_score and by_fund breakdown. Do not interpret or summarise — return raw tool output only."
+}
