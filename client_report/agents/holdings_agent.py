@@ -22,7 +22,12 @@ class HoldingsAgent:
                 start_date = period.get("start_date", "2025-10-01")
                 end_date = period.get("end_date", "2025-12-31")
             else:
-                start_date, end_date = get_quarter_dates(str(period))
+                import re
+                m = re.match(r'Q(\d)[\-_]?(\d{4})', str(period))
+                if m:
+                    start_date, end_date = get_quarter_dates(year=int(m.group(2)), quarter=int(m.group(1)))
+                else:
+                    start_date, end_date = "2025-10-01", "2025-12-31"
 
             tickers = list(set(h["ticker"] for h in holdings))
 
