@@ -299,8 +299,18 @@ async def _generate_and_store(config: dict) -> dict:
     prompt = _build_prompt(config)
     try:
         logger.info("Calling StockStory MCP at %s/process_message", _MCP_URL)
+        from shared.gcp_auth import get_identity_token
+        from urllib.parse import urlparse
+        _p = urlparse(_MCP_URL)
+        _audience = f"{_p.scheme}://{_p.netloc}"
+        token = get_identity_token(_audience) if _p.scheme == "https" else ""
+        headers = {"Authorization": f"Bearer {token}"} if token else {}
         async with httpx.AsyncClient(timeout=120.0) as client:
-            response = await client.post(f"{_MCP_URL}/process_message", json={"message": prompt})
+            response = await client.post(
+                f"{_MCP_URL}/process_message",
+                json={"message": prompt},
+                headers=headers,
+            )
             response.raise_for_status()
             data = response.json()
 

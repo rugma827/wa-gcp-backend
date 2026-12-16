@@ -13,10 +13,10 @@ def _require_env(name: str) -> str:
     return val
 
 
-GCP_PROJECT_ID = _require_env("GCP_PROJECT_ID")
-GCP_LOCATION   = _require_env("GCP_LOCATION")
-BQ_DATASET     = os.getenv("BQ_DATASET", "wealth_advisor")
-CONTEXT_SET_ID = os.getenv("CONTEXT_SET_ID", "wealth-advisor-cs-v1")
+GCP_PROJECT_ID     = _require_env("GCP_PROJECT_ID")
+GCP_LOCATION       = _require_env("GCP_LOCATION")
+DATAPLEX_LOCATION  = os.getenv("DATAPLEX_LOCATION", "us-west1")
+BQ_DATASET         = os.getenv("BQ_DATASET", "wealth_advisor")
 
 GEMINI_MODEL_ID = os.getenv("GEMINI_MODEL_ID", "gemini-3.5-flash-lite")
 

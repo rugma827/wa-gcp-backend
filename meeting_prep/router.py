@@ -199,6 +199,7 @@ def _build_calendar_service(uid: str):
 
 async def _call_mcp_tool(tool_name: str, arguments: dict) -> dict:
     """Call a tool on the wa-mcp Cloud Run MCP server via streamable HTTP."""
+    from shared.gcp_auth import get_identity_token
     payload = {
         "jsonrpc": "2.0",
         "id": uuid.uuid4().hex,
@@ -206,11 +207,15 @@ async def _call_mcp_tool(tool_name: str, arguments: dict) -> dict:
         "params": {"name": tool_name, "arguments": arguments},
     }
     try:
+        # Audience = base URL without path
+        audience = _MCP_URL.split("/mcp")[0]
+        token = get_identity_token(audience)
         async with httpx.AsyncClient(timeout=3600) as client:
             resp = await client.post(
                 _MCP_URL,
                 json=payload,
                 headers={
+                    "Authorization": f"Bearer {token}",
                     "Accept": "application/json, text/event-stream",
                     "Content-Type": "application/json",
                 },
