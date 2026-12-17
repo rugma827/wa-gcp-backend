@@ -9,7 +9,6 @@ resolution, MCP call, helper call, and graph-walking logic directly.
 """
 
 import os
-import textwrap
 from typing import Any
 
 from google.cloud import storage
@@ -120,20 +119,9 @@ async def _run_graph(graph: dict, params: dict) -> dict:
 
 def _render_py(graph: dict) -> str:
     wf_id = graph["wf_id"]
-    return textwrap.dedent(f"""\
-        \"\"\"
-        Generated workflow: {wf_id}
-        Goal: {graph.get('goal', '')}
-        DO NOT EDIT — regenerated on every approve.
-        \"\"\"
-        {_RUNTIME_TEMPLATE}
-
-        _GRAPH = {repr(graph)}
-
-
-        async def execute(params: dict) -> dict:
-            return await _run_graph(_GRAPH, params)
-    """)
+    header = f'"""\nGenerated workflow: {wf_id}\nGoal: {graph.get("goal", "")}\nDO NOT EDIT — regenerated on every approve.\n"""'
+    footer = f'_GRAPH = {repr(graph)}\n\n\nasync def execute(params: dict) -> dict:\n    return await _run_graph(_GRAPH, params)\n'
+    return f"{header}\n{_RUNTIME_TEMPLATE}\n{footer}"
 
 
 def _gcs_path(wf_id: str) -> str:
