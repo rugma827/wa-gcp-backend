@@ -6,26 +6,9 @@ from typing import Dict, Any, List, Optional
 from contextlib import AsyncExitStack
 from pathlib import Path
 
-import httpx
 from mcp import ClientSession
 from mcp.client.stdio import stdio_client, StdioServerParameters
 from mcp.client.sse import sse_client
-
-
-def _auth_headers(url: str) -> dict:
-    """Return Authorization header for a Cloud Run URL, empty dict for localhost."""
-    if "localhost" in url or "127.0.0.1" in url:
-        return {}
-    try:
-        from shared.gcp_auth import get_identity_token
-        # Audience = scheme + host only
-        from urllib.parse import urlparse
-        p = urlparse(url)
-        audience = f"{p.scheme}://{p.netloc}"
-        return {"Authorization": f"Bearer {get_identity_token(audience)}"}
-    except Exception as e:
-        print(f"Warning: could not get identity token for {url}: {e}")
-        return {}
 
 class MCPManager:
     def __init__(self, config_path: str = None):
@@ -69,9 +52,8 @@ class MCPManager:
                 url = cfg.get("url")
                 if not url:
                     raise ValueError(f"SSE server '{server_name}' requires a 'url'")
-                headers = _auth_headers(url)
                 read, write = await stack.enter_async_context(
-                    sse_client(url, headers=headers)
+                    sse_client(url)
                 )
             else:
                 raise ValueError(f"Unknown server type: {server_type}")
