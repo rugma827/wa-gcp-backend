@@ -123,6 +123,8 @@ async def generic_exception_handler(request: Request, exc: Exception):
 
 # ── Routers ───────────────────────────────────────────────────────────────────
 
+from registry.router import router as registry_router
+from composer.router import router as composer_router
 from meeting_prep.router import router as meeting_prep_router
 from assist.router import router as assist_router
 from client_report.router import router as client_report_router
@@ -132,6 +134,8 @@ from client_impact.router import router as client_impact_router
 from portfolio_rebalance.router import router as portfolio_rebalance_router
 from morning_notes.router import router as morning_notes_router
 
+app.include_router(registry_router)
+app.include_router(composer_router)
 app.include_router(meeting_prep_router)
 app.include_router(assist_router)
 app.include_router(client_report_router)

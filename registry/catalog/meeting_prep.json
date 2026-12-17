@@ -1,0 +1,464 @@
+{
+  "source": "meeting_prep_mcp",
+  "mcp_url_env": "MCP_SERVER_URL",
+  "domain": "wealth_management",
+  "tools": [
+    {
+      "name": "get_meeting_brief",
+      "category": "mcp_tool",
+      "label": "Full Meeting Brief",
+      "description": "Assembles the complete end-to-end advisor meeting brief. Internally runs portfolio snapshot, risks & opportunities (all 5 sub-skills), discussion angles, next best actions, recent activity, and fund news in one call. USE THIS when a full brief is requested or when 3 or more of its sub-components are needed together — do NOT add separate nodes for snapshot, risks, discussion angles, NBA, or activity alongside this tool, they are already included.",
+      "capability_tags": ["meeting", "brief", "client-prep", "full-prep", "assembly", "complete"],
+      "subsumes": [
+        "get_portfolio_snapshot",
+        "get_risks_and_opportunities",
+        "get_discussion_angles",
+        "get_next_best_actions",
+        "get_recent_activity",
+        "get_holding_trends",
+        "get_portfolio_performance_insights",
+        "get_allocation_drift_and_policy_insights",
+        "get_concentration_risk_insights",
+        "get_liquidity_and_goal_insights",
+        "get_market_and_investment_insights",
+        "get_fund_news"
+      ],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Natural language task string including client name e.g. 'Generate full meeting brief for {client_name}'"
+        },
+        "task_id": {
+          "type": "string",
+          "required": false,
+          "description": "Tracking ID for Firestore progress polling"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "client_id": "string",
+          "meeting_id": "string",
+          "reply": "string — human-readable summary",
+          "result": {
+            "client": "object — client profile: name, aum, risk_tolerance, goals",
+            "holdings": "object — holdings table, total value, cost basis, returns, per-fund performance",
+            "risk": "object — risk signals array, risk metrics panel, 5 skill sections",
+            "discussionAngles": "array — talking points with title, evidence, decision question",
+            "nextBestActions": "array — prioritised advisor action items",
+            "activity": "array — last 6 CRM interactions with sentiment",
+            "fundNews": "array — news summaries for significant holdings"
+          }
+        }
+      },
+      "composable_with": ["send_email", "compose_email_body"],
+      "depends_on": [],
+      "latency_tier": "high"
+    },
+    {
+      "name": "get_portfolio_snapshot",
+      "category": "mcp_tool",
+      "label": "Portfolio Snapshot",
+      "description": "Get a client's full portfolio snapshot: holdings table, total value, cost basis, unrealized gain/loss, YTD and 1-year returns, and per-fund trends. NOTE: get_holding_trends is a sub-slice of this tool's output — if you include get_portfolio_snapshot, do NOT also include get_holding_trends. NOTE: if get_meeting_brief is in the graph, do NOT include this tool — brief already contains the full snapshot.",
+      "capability_tags": ["portfolio", "holdings", "valuation", "returns", "snapshot"],
+      "contained_in": ["get_meeting_brief"],
+      "subsumes": ["get_holding_trends"],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Portfolio snapshot for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "client_id": "string",
+          "meeting_id": "string",
+          "result": {
+            "holdings": {
+              "totalValue": "number",
+              "costBasis": "number",
+              "unrealizedGL": "number",
+              "returns": "object — { ytd, one_year }",
+              "performance": "array — per-fund rows with weight, returns, trend",
+              "keyInsight": "array — string insight bullets"
+            },
+            "client": "object — client profile"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_discussion_angles", "send_email", "compose_email_body"],
+      "depends_on": [],
+      "latency_tier": "medium"
+    },
+    {
+      "name": "get_risks_and_opportunities",
+      "category": "mcp_tool",
+      "label": "Risks & Opportunities",
+      "description": "Run a comprehensive multi-domain risk and opportunity assessment across all 5 risk sub-skills: portfolio performance, allocation drift, concentration risk, liquidity/goals, and market triggers. NOTE: if you include get_risks_and_opportunities, do NOT also include any of its 5 sub-tools (get_portfolio_performance_insights, get_allocation_drift_and_policy_insights, get_concentration_risk_insights, get_liquidity_and_goal_insights, get_market_and_investment_insights) — they are already computed inside this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["risk", "signals", "compliance", "ips", "concentration", "liquidity", "opportunities", "all-risks"],
+      "contained_in": ["get_meeting_brief"],
+      "subsumes": [
+        "get_portfolio_performance_insights",
+        "get_allocation_drift_and_policy_insights",
+        "get_concentration_risk_insights",
+        "get_liquidity_and_goal_insights",
+        "get_market_and_investment_insights"
+      ],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Risks and opportunities for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — risk signal objects with type, severity, observation, assessment",
+            "riskMetrics": "array — 5 deterministic risk metric rows",
+            "skillSections": "array — grouped risk sections by skill (perf, allocation, concentration, liquidity, market)"
+          }
+        }
+      },
+      "composable_with": ["get_discussion_angles", "get_meeting_brief", "send_email"],
+      "depends_on": [],
+      "latency_tier": "high"
+    },
+    {
+      "name": "get_discussion_angles",
+      "category": "mcp_tool",
+      "label": "Discussion Angles",
+      "description": "Generate advisor talking points and discussion angles for a client meeting. IMPORTANT: this tool also produces nextBestActions in its output — if you need both discussion angles AND next best actions, use only this tool, do NOT add a separate get_next_best_actions node. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["agenda", "talking-points", "discussion", "decision-questions", "angles"],
+      "contained_in": ["get_meeting_brief"],
+      "subsumes": ["get_next_best_actions"],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Discussion angles for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "discussionAngles": "array — talking points with title, desc, evidence, decision question",
+            "nextBestActions": "array — prioritised advisor action items (also available here, no need for separate get_next_best_actions node)"
+          }
+        }
+      },
+      "composable_with": ["get_next_best_actions", "get_meeting_brief", "send_email"],
+      "depends_on": ["get_risks_and_opportunities"],
+      "latency_tier": "medium"
+    },
+    {
+      "name": "get_recent_activity",
+      "category": "mcp_tool",
+      "label": "Recent Activity",
+      "description": "Retrieve the last 6 CRM interactions for a client — meeting notes, calls, emails — with sentiment analysis and key decisions. NOTE: if get_meeting_brief is in the graph, do NOT include this tool — activity is already included in the brief.",
+      "capability_tags": ["crm", "interactions", "sentiment", "activity", "history", "timeline"],
+      "contained_in": ["get_meeting_brief"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Recent activity for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "activity": "array — interaction objects with date, type, summary, sentiment, decision"
+          }
+        }
+      },
+      "composable_with": ["get_meeting_brief", "get_discussion_angles"],
+      "depends_on": [],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_holding_trends",
+      "category": "mcp_tool",
+      "label": "Holding Trends",
+      "description": "Get per-fund trend classifications (Growing, Stable, Decelerating, Declining) comparing YTD vs 2024 returns. USE ONLY when trend classifications are the sole requirement. NOTE: get_portfolio_snapshot already contains this data — if snapshot is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["trends", "fund-performance", "ytd", "returns", "momentum"],
+      "contained_in": ["get_meeting_brief", "get_portfolio_snapshot"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Holding trends for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "performance": "array — per-fund rows with trend direction, ytd, one_year",
+            "keyInsight": "array — string insight bullets"
+          }
+        }
+      },
+      "composable_with": ["get_portfolio_snapshot", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_portfolio_performance_insights",
+      "category": "mcp_tool",
+      "label": "Performance Insights",
+      "description": "Get performance-risk signals only: holding-level and portfolio-level return changes and benchmark gaps. USE ONLY when performance signals are the sole requirement. NOTE: get_risks_and_opportunities already computes this as one of its 5 sub-skills — if risks tool is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["performance", "returns", "benchmark-gap", "signals"],
+      "contained_in": ["get_meeting_brief", "get_risks_and_opportunities"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Performance insights for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — performance signal objects"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "medium"
+    },
+    {
+      "name": "get_allocation_drift_and_policy_insights",
+      "category": "mcp_tool",
+      "label": "Allocation Drift & Policy",
+      "description": "Get allocation-drift signals only: check asset-class allocation against IPS targets and min/max ranges to surface drift warnings and policy breaches. USE ONLY when allocation drift is the sole requirement. NOTE: get_risks_and_opportunities already computes this as one of its 5 sub-skills — if risks tool is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["allocation", "drift", "ips-breach", "policy", "rebalancing"],
+      "contained_in": ["get_meeting_brief", "get_risks_and_opportunities"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Allocation drift for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — allocation drift signal objects"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_concentration_risk_insights",
+      "category": "mcp_tool",
+      "label": "Concentration Risk",
+      "description": "Get concentration-risk signals only: evaluate single-fund, issuer, and sector concentration against IPS limits. USE ONLY when concentration risk is the sole requirement. NOTE: get_risks_and_opportunities already computes this as one of its 5 sub-skills — if risks tool is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["concentration", "single-fund", "issuer", "sector", "overweight"],
+      "contained_in": ["get_meeting_brief", "get_risks_and_opportunities"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Concentration risk for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — concentration risk signal objects"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_liquidity_and_goal_insights",
+      "category": "mcp_tool",
+      "label": "Liquidity & Goals",
+      "description": "Get liquidity and goal-gap signals only: idle cash vs net worth, short-term liquidity needs, goal funding gaps, approaching retirement horizons. USE ONLY when liquidity/goals is the sole requirement. NOTE: get_risks_and_opportunities already computes this as one of its 5 sub-skills — if risks tool is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["liquidity", "cash", "goals", "retirement", "gap", "funding"],
+      "contained_in": ["get_meeting_brief", "get_risks_and_opportunities"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Liquidity and goals for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — liquidity and goal gap signal objects"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_discussion_angles", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_market_and_investment_insights",
+      "category": "mcp_tool",
+      "label": "Market & Investment Insights",
+      "description": "Get market-regime signals only: VIX, SPY, QQQ indicators and fund/benchmark commentary to identify market-driven review triggers. USE ONLY when market context is the sole requirement. NOTE: get_risks_and_opportunities already computes this as one of its 5 sub-skills — if risks tool is in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["market", "vix", "regime", "macro", "triggers", "investment"],
+      "contained_in": ["get_meeting_brief", "get_risks_and_opportunities"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Market insights for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "signals": "array — market condition signal objects"
+          }
+        }
+      },
+      "composable_with": ["get_risks_and_opportunities", "get_discussion_angles", "get_meeting_brief"],
+      "depends_on": [],
+      "latency_tier": "medium"
+    },
+    {
+      "name": "get_next_best_actions",
+      "category": "mcp_tool",
+      "label": "Next Best Actions",
+      "description": "Extract prioritized, actionable advisor preparation tasks and follow-ups without returning full discussion-angle framing. USE ONLY when actions alone are needed with no discussion angles. NOTE: get_discussion_angles already produces nextBestActions in its output — if discussion angles are in the graph, do NOT add this tool. NOTE: if get_meeting_brief is in the graph, do NOT include this tool.",
+      "capability_tags": ["actions", "recommendations", "follow-up", "next-steps", "priorities"],
+      "contained_in": ["get_meeting_brief", "get_discussion_angles"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Next best actions for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "nextBestActions": "array — action objects with label, desc, priority, category"
+          }
+        }
+      },
+      "composable_with": ["get_discussion_angles", "get_meeting_brief", "send_email"],
+      "depends_on": ["get_discussion_angles"],
+      "latency_tier": "low"
+    },
+    {
+      "name": "get_fund_news",
+      "category": "mcp_tool",
+      "label": "Fund News",
+      "description": "Generate concise live news and return summaries for the client's significant holdings (>5% portfolio weight). NOTE: if get_meeting_brief is in the graph, do NOT include this tool — fund news is already included in the brief.",
+      "capability_tags": ["news", "holdings-news", "market-commentary", "fund-updates", "earnings"],
+      "contained_in": ["get_meeting_brief"],
+      "subsumes": [],
+      "input_schema": {
+        "task": {
+          "type": "string",
+          "required": true,
+          "description": "Advisor request string including client name e.g. 'Fund news for {client_name}'"
+        },
+        "meeting_id": {
+          "type": "string",
+          "required": false,
+          "description": "Meeting ID for cache scoping"
+        }
+      },
+      "output_schema": {
+        "status": "string — ok | partial | error",
+        "data": {
+          "result": {
+            "fundNews": "array — news objects with fund, headline, summary, date, sentiment"
+          }
+        }
+      },
+      "composable_with": ["get_meeting_brief", "get_discussion_angles"],
+      "depends_on": [],
+      "latency_tier": "medium"
+    }
+  ]
+}

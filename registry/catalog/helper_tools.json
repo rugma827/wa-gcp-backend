@@ -1,0 +1,128 @@
+{
+  "source": "helper_tools",
+  "repo": "WA_gcp_backend/Helper_tools",
+  "tools": [
+    {
+      "name": "get_calendar_events",
+      "category": "helper_tool",
+      "label": "Get Calendar Events",
+      "description": "Fetches Google Calendar events for a user within a date range. Returns a list of calendar event objects including title, start time, attendees and meeting ID.",
+      "capability_tags": ["calendar", "events", "schedule", "meetings", "upcoming"],
+      "entry_point": {
+        "module": "Helper_tools.calendar_tool",
+        "function": "get_calendar_events",
+        "is_async": true
+      },
+      "input_schema": {
+        "uid": {
+          "type": "string",
+          "required": true,
+          "description": "Firebase user ID — used to load the stored Google OAuth token"
+        },
+        "day_offset": {
+          "type": "integer",
+          "required": false,
+          "description": "Days from today to start fetching (0 = today, 1 = tomorrow). Default 0."
+        },
+        "num_days": {
+          "type": "integer",
+          "required": false,
+          "description": "Number of days to fetch events for. Default 1."
+        },
+        "max_results": {
+          "type": "integer",
+          "required": false,
+          "description": "Maximum number of events to return. Default 50."
+        }
+      },
+      "output_schema": {
+        "events": "array — Google Calendar event objects with id, summary, start, end, attendees",
+        "error": "string — present only on failure: no_token | fetch_failed",
+        "message": "string — human-readable error detail, present only on failure"
+      },
+      "composable_with": ["get_meeting_brief", "get_portfolio_snapshot"],
+      "depends_on": [],
+      "latency_tier": "low",
+      "domain": "utility",
+      "requires_oauth": true
+    },
+    {
+      "name": "compose_email_body",
+      "category": "helper_tool",
+      "label": "Compose Email Body",
+      "description": "Formats a meeting brief result object into a structured HTML or plain-text email body. Extracts client summary, discussion angles, next best actions and recent activity into a readable email layout.",
+      "capability_tags": ["email", "compose", "format", "body", "template", "meeting-brief"],
+      "entry_point": {
+        "module": "Helper_tools.email_tool",
+        "function": "compose_email_body",
+        "is_async": true
+      },
+      "input_schema": {
+        "content": {
+          "type": "object",
+          "required": true,
+          "description": "Meeting brief result object — the data.result field from get_meeting_brief output"
+        },
+        "format": {
+          "type": "string",
+          "required": false,
+          "description": "Output format: html or text. Default html."
+        }
+      },
+      "output_schema": {
+        "subject": "string — auto-generated email subject line",
+        "body": "string — formatted HTML or plain-text email body",
+        "format": "string — html or text"
+      },
+      "composable_with": ["get_meeting_brief", "send_email"],
+      "depends_on": ["get_meeting_brief"],
+      "latency_tier": "low",
+      "domain": "utility",
+      "requires_oauth": false
+    },
+    {
+      "name": "send_email",
+      "category": "helper_tool",
+      "label": "Send Email",
+      "description": "Sends a transactional email via Resend. No OAuth required — uses a Resend API key stored in Secret Manager. Free tier supports 3000 emails/month.",
+      "capability_tags": ["email", "send", "notify", "communicate", "deliver", "resend"],
+      "entry_point": {
+        "module": "Helper_tools.email_tool",
+        "function": "send_email",
+        "is_async": true
+      },
+      "input_schema": {
+        "to": {
+          "type": "string",
+          "required": true,
+          "description": "Recipient email address"
+        },
+        "subject": {
+          "type": "string",
+          "required": true,
+          "description": "Email subject line"
+        },
+        "body": {
+          "type": "string",
+          "required": true,
+          "description": "Email body — HTML or plain text matching the format field"
+        },
+        "format": {
+          "type": "string",
+          "required": false,
+          "description": "Body MIME type: html or text. Default html."
+        }
+      },
+      "output_schema": {
+        "sent": "boolean — true if email was delivered successfully",
+        "message_id": "string — Resend message ID on success, null on failure",
+        "error": "string — present only on failure"
+      },
+      "composable_with": ["compose_email_body", "get_meeting_brief"],
+      "depends_on": ["compose_email_body"],
+      "latency_tier": "low",
+      "domain": "utility",
+      "requires_oauth": false
+    }
+  ]
+}
