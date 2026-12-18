@@ -1,12 +1,16 @@
 """wa-backend — GCP-native FastAPI backend for Wealth Advisor.
 
 Modules mounted:
-  /meeting-prep/*   — Meeting Prep (MCP client → wa-mcp)
-  /monitor/*        — Client Monitor (Priority Queue)
-
-Planned (add include_router calls when ready):
-  /morning-notes/*  — Morning Notes
-  /cia/*            — Client Impact Assessment
+  /registry/*           — Tool registry
+  /composer/*           — Agent Composer (plan / approve / run)
+  /meeting-prep/*       — Meeting Prep (MCP client → wa-mcp)
+  /assist/*             — Assist
+  /client-report/*      — Client Report
+  /client-monitor/*     — Client Monitor (Priority Queue)
+  /market-research/*    — Market Research
+  /client-impact/*      — Client Impact Assessment
+  /portfolio-rebalance/ — Portfolio Rebalance
+  /morning-notes/*      — Morning Notes
 """
 
 import logging
@@ -153,7 +157,7 @@ def health():
     return {
         "status": "healthy",
         "service": "wa-backend",
-        "modules": ["meeting_prep", "assist", "client_report", "client_monitor", "market_research", "client_impact", "portfolio_rebalance", "morning_notes"],
+        "modules": ["registry", "composer", "meeting_prep", "assist", "client_report", "client_monitor", "market_research", "client_impact", "portfolio_rebalance", "morning_notes"],
     }
 
 
