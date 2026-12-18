@@ -61,7 +61,7 @@
         "content": {
           "type": "object",
           "required": true,
-          "description": "Meeting brief result object — the data.result field from get_meeting_brief output"
+          "description": "Meeting brief result object — must be wired as __from:n1.data.result__ when chained from get_meeting_brief. Contains client, holdings, risk, discussionAngles, nextBestActions, activity fields."
         },
         "format": {
           "type": "string",

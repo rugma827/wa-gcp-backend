@@ -74,7 +74,7 @@ def _build_html_body(client_name, holdings, angles, actions, activity) -> str:
         for a in angles[:5]
     )
     actions_html = "".join(
-        f"<li>{a.get('label', a.get('title', ''))}: {a.get('desc', a.get('description', ''))}</li>"
+        f"<li><strong>{a.get('label', a.get('title', ''))}</strong>: {a.get('rationale', a.get('desc', a.get('description', '')))}</li>"
         for a in actions[:5]
     )
     activity_html = "".join(
@@ -119,8 +119,7 @@ def _build_text_body(client_name, holdings, angles, actions, activity) -> str:
         lines.append(f"  - {a.get('title', '')}: {a.get('desc', a.get('description', ''))}")
     lines += ["", "NEXT BEST ACTIONS"]
     for a in actions[:5]:
-        lines.append(f"  - {a.get('label', a.get('title', ''))}: {a.get('desc', a.get('description', ''))}")
-    lines += ["", "RECENT ACTIVITY"]
+        lines.append(f"  - {a.get('label', a.get('title', ''))}: {a.get('rationale', a.get('desc', a.get('description', '')))}")            lines += ["", "RECENT ACTIVITY"]
     for act in activity[:3]:
         lines.append(f"  - {act.get('date', '')} — {act.get('summary', '')}")
 
